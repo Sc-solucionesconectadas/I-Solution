@@ -1,501 +1,505 @@
 {
-  "contentSha256": "ad8816092b6617b794eef75c89d18624c13bfcb075c521f57a953a79fa2e2612",
+  "contentSha256": "8b6c7c9b186350cdc704f35fa59e359eb01b19a92f27a2b9bb2b5dca80c004c4",
   "products": {
     "radar-nivel-80-120-ghz": {
       "file": "ficha-radar-nivel-80-120-ghz.pdf",
-      "pdfSha256": "6e9eba21db00079a0eab1a4957b6f15d0beb3d07852dc762a7c4b35028280308"
+      "pdfSha256": "88952447ad3d45844037ca52d26086a29bb4d3cc9df6d48524016b08e57992f3"
     },
     "radar-nivel-26-ghz": {
       "file": "ficha-radar-nivel-26-ghz.pdf",
-      "pdfSha256": "bd8bb911139e9af178e30e945330a7b05a8c02802c882d73c3f36f03998f93dd"
+      "pdfSha256": "1b77e14593767dd91f4f10bcd21831680d4ab879b22cdb9c4313c46ee016753d"
     },
     "caudalimetro-electromagnetico-sanitario": {
       "file": "ficha-caudalimetro-electromagnetico-sanitario.pdf",
-      "pdfSha256": "13fde421047e6ec04f416e5dd74ef27d1b669f823f2cf85d51dc85e37bf8e708"
+      "pdfSha256": "b887407d1c9bb7900eae2dfd1c2fbae2620ca95d9b5f362fc068e2001fa1525f"
     },
     "transmisor-presion-smart": {
       "file": "ficha-transmisor-presion-smart.pdf",
-      "pdfSha256": "e99d976982dafaf29701ed8c99aa0dfa8ff5f7d6e7a84e7c31f252d7feafb603"
+      "pdfSha256": "fa080c8b31eff0763ac205cc277082aee9856e2888473ba2010a65b390460182"
     },
     "transmisor-presion-smart-alta-temperatura": {
       "file": "ficha-transmisor-presion-smart-alta-temperatura.pdf",
-      "pdfSha256": "224c8a61d53a4d5d39a3186de619f7b2074c59e48d765b5f7a01000c75d6723a"
+      "pdfSha256": "e1bbe389c1882df75b6e6565d834091d957890b0fc5695d720c5499b74557baa"
     },
     "caudalimetros-electromagneticos": {
       "file": "ficha-caudalimetros-electromagneticos.pdf",
-      "pdfSha256": "b6ba585140fbdb1dadf5719ac463c9f81bc85aa6ff0301586b2192b38d7b19c4"
+      "pdfSha256": "eb57081a8c18922d8a1c38b40d4bca9a22e55a6046785ba935bd4db9dedbdd7d"
     },
     "caudalimetros-vortex": {
       "file": "ficha-caudalimetros-vortex.pdf",
-      "pdfSha256": "db2127926f0a50f975143bc68897fbd93ef1c5a2045d6ed5799b5ec71d1be95f"
+      "pdfSha256": "1b34f4e5bc983b640e8400006da6f6e079d217579054e871d251ded0c0e4a811"
     },
     "caudalimetros-ultrasonicos": {
       "file": "ficha-caudalimetros-ultrasonicos.pdf",
-      "pdfSha256": "3b5f34296fadac9a925f4b5e4d150ba598c022d079aa2bbe1799137a5067b524"
+      "pdfSha256": "4e44ed6d30f9fb2c3a9f4a93ba40079a6aa15cc2c77941e69b10bfe62be42aa8"
     },
     "caudalimetros-dispersion-termica": {
       "file": "ficha-caudalimetros-dispersion-termica.pdf",
-      "pdfSha256": "cd84770227f66c46d3a04725e9c7c35e07d96d8b0e920b9947f7de472b712168"
+      "pdfSha256": "b14e917c48e8d1d2af49061eecb6dd0903954c6dd651910e9dbbff44c9b68cff"
     },
     "caudalimetros-turbina": {
       "file": "ficha-caudalimetros-turbina.pdf",
-      "pdfSha256": "a96b0ce0ff70002e82c76069e09ee6059510deb210d34360692a990dda47829d"
+      "pdfSha256": "36a5e6c05eeaed0287cb656a46460a6fd4c072bea181c372249e7c3ef91bea60"
     },
     "caudalimetros-area-variable": {
       "file": "ficha-caudalimetros-area-variable.pdf",
-      "pdfSha256": "e627335b9a112da3047bfaffa59b07d9af30fe9557feb4482daed8f1c092d68f"
+      "pdfSha256": "7819c4a9f64408454da779d5e1c8f3afaa45b65855f6011bf8686c3ce116909a"
     },
     "transmisores-nivel-ultrasonicos": {
       "file": "ficha-transmisores-nivel-ultrasonicos.pdf",
-      "pdfSha256": "bfa5527229580e081f5aa7512b2a8b944fdb7cc9fda4d2ee6d152ff1f1bf10d5"
+      "pdfSha256": "f4653d021382f0a70a54a675ec5dd32c94950149c09f1d001e33456c1841920b"
     },
     "radares-nivel-onda-guiada": {
       "file": "ficha-radares-nivel-onda-guiada.pdf",
-      "pdfSha256": "723aa867052959e1e5daa31a0f6bc9097451ef47dbe9573557fcc7c4f0e1c0bc"
+      "pdfSha256": "52a21898428c552ad956839c1ed79ca84a14e95b0e340e0791c2af1cad7106de"
     },
     "detectores-nivel-solidos-liquidos": {
       "file": "ficha-detectores-nivel-solidos-liquidos.pdf",
-      "pdfSha256": "380d280fb2603be6dc92b26604eb81703b134f7ca7d8d08acdee19f98c8837b9"
+      "pdfSha256": "5341aced6392e30e711baddfc54a22c07f558ac87c09dd595c874a74dfe7181d"
     },
     "analizadores-liquidos": {
       "file": "ficha-analizadores-liquidos.pdf",
-      "pdfSha256": "72ca98f989c5d59d626be35342cccf1abc1776951ef73bc6fa2405c67b2bd785"
+      "pdfSha256": "d504b2a644fb1fae56d6a54fd9b036cbe6b57652c7c061cf9a4b62079695b0ef"
     },
     "analizadores-cloro-libre": {
       "file": "ficha-analizadores-cloro-libre.pdf",
-      "pdfSha256": "ef176c751895e7a8bcec90d76eb9940603cb689e5a863994c11da76271ab30d5"
+      "pdfSha256": "32d1563e599fd124932b4ee1479cfba9f453e30c2c6804603eb5c46cf24b8017"
     },
     "endress-promag-w10": {
       "file": "ficha-endress-promag-w10.pdf",
-      "pdfSha256": "7e7d5663385926a79a8805b8ba0b892ea071fde11167e63fbd0ad482bee14a42"
+      "pdfSha256": "667c1327c66520b97f1f5c5d7e0d5e91bf91a74a998993720bc00024827d9c18"
     },
     "sino-inst-coriolis-serie-u": {
       "file": "ficha-sino-inst-coriolis-serie-u.pdf",
-      "pdfSha256": "7b8812e1729596e47636025c1cf34340a4da663493387032c5c08a6cf4852bf9"
+      "pdfSha256": "fdb82aafc1515a5079cc45fcce034d1781b7003ba4b078e84c8279a5b518030c"
     },
     "trumen-lsv": {
       "file": "ficha-trumen-lsv.pdf",
-      "pdfSha256": "8e83a5d12ec2cb42a8a7347fe7399c3ce3b0d6dbcbe32c13d42d8c7d84fa3e79"
+      "pdfSha256": "a54fe017147f729b13499a4a0a4faff9e5efedc7e1863352d129cb774be34acb"
     },
     "siemens-sitrans-probe-lu240": {
       "file": "ficha-siemens-sitrans-probe-lu240.pdf",
-      "pdfSha256": "e989cfaacdf6b0be08a613beebf6d861622c0d4e5e938a4c5f14b9aefa4f6eff"
+      "pdfSha256": "08e84d560ad6b2656bba3f92fe603de493174d2e650ec3bfa161d1432c6458c1"
     },
     "yokogawa-ejx530a": {
       "file": "ficha-yokogawa-ejx530a.pdf",
-      "pdfSha256": "1535702cf3d191c39cd3b2d77debf7eb9828c18c6dedd9e9d861acf55cc893e2"
+      "pdfSha256": "497bdbe47733436e5d9159281433a8bac443bac652e0802027e23893431d2ef8"
     },
     "endress-liquiline-cm442": {
       "file": "ficha-endress-liquiline-cm442.pdf",
-      "pdfSha256": "5fe9c84f7c8a818bad809305d7ec72aba09f422c6a9a65d6699f959a806f9c64"
+      "pdfSha256": "2fda9f9355499eecee4bd53fe27611767384768f5e5a9f1407b5f63f42398c67"
     },
     "siemens-simatic-s7-1200-g2": {
       "file": "ficha-siemens-simatic-s7-1200-g2.pdf",
-      "pdfSha256": "f2fcc76aab26877c4ebd567e9a852ddacfab411ab79382a21c8986b33b2152cd"
+      "pdfSha256": "19075e324e67e8a6fab3f7276d4f1d5242d4bce8946548739755d97fe4d46adf"
     },
     "schneider-modicon-m221": {
       "file": "ficha-schneider-modicon-m221.pdf",
-      "pdfSha256": "06040e39f32f0471d92a4b4f6db860d2069411786f80853456c7f0d093f77d25"
+      "pdfSha256": "9bc3cedfbf62e9cea216b94e97db909ac3871f26e63fadd446fcd604356419ad"
     },
     "schneider-harmony-st6": {
       "file": "ficha-schneider-harmony-st6.pdf",
-      "pdfSha256": "eb802284b738483fa9d6084935dbc1e3583e3ac36bb60bf0532f62afe7322e60"
+      "pdfSha256": "67af7ffa6c6654341e1e07c9e1bd5509c1ea7b136704e2c37ebf1cbc1643bde9"
     },
     "trumen-lsvr": {
       "file": "ficha-trumen-lsvr.pdf",
-      "pdfSha256": "66d1850d32d3724047bec0b6309d90302f0a25dc5bb82c88648143a813db7a38"
+      "pdfSha256": "58cc267af6928ceb0eb048c5ea4d19ce56ceb0e059288c61adb9db5e117de066"
     },
     "trumen-lfv": {
       "file": "ficha-trumen-lfv.pdf",
-      "pdfSha256": "55eedeed0d487fff1d6ff3b3046d1c20b3fe5e8546106443c679e0fcac6bc90b"
+      "pdfSha256": "72672168b3f1ba7ee10740890c701350c774c03fd29559155ca89a0f9b0cb211"
     },
     "trumen-lfv-11": {
       "file": "ficha-trumen-lfv-11.pdf",
-      "pdfSha256": "a0b0fe9f9087753d879a973d024e388bbe16cf7cbc5b1fe7c587d62e7d6c7951"
+      "pdfSha256": "de8a36be2daf023ad833cb6fa1a42f9de9eff0d231cec7e25291ae934c289232"
     },
     "trumen-lfv-12": {
       "file": "ficha-trumen-lfv-12.pdf",
-      "pdfSha256": "6a58e100a06d0c07c98b268c611fc540023ca588bc13f74f6129d4698c3b565b"
+      "pdfSha256": "36a74eaa383e3bda925a0881b9819f36b20a7096e7de33f7bd9fff279feeed88"
     },
     "trumen-lsy": {
       "file": "ficha-trumen-lsy.pdf",
-      "pdfSha256": "3c87059cb978d142910a8ad0a66637f2aeaea48e7642464bbeca6195cca7ad45"
+      "pdfSha256": "c984bde61339721eeb1fda1559813ce2130df1703ef8ac4fd3dbaa3595b196d0"
     },
     "trumen-lmc": {
       "file": "ficha-trumen-lmc.pdf",
-      "pdfSha256": "511a2ab7b5533962e280058936d39f269945bcc094e7149ce7631fc62f50bc29"
+      "pdfSha256": "4d2930d3db0f1752db15dcecd7433603647273c60c62d57d397c1a54bf236bb3"
     },
     "trumen-lws": {
       "file": "ficha-trumen-lws.pdf",
-      "pdfSha256": "bcebf0a0794d0535b83b5b09b5ddbfaabf26893a03b0bcaeba1901f946451eef"
+      "pdfSha256": "56a03e7403a3ab25b7e36f445b44a8432a6c0a9881686cc78b307bca690410cd"
     },
     "trumen-lsr": {
       "file": "ficha-trumen-lsr.pdf",
-      "pdfSha256": "3cf269e5eb6d31ed817a9196c7f2265505db4c746983464a0c7ac9d4db6323fb"
+      "pdfSha256": "cd81d0d3ec8aaa917c208034198db0749247381f3a229a3bc580a0a66794764b"
     },
     "trumen-lmf-tm": {
       "file": "ficha-trumen-lmf-tm.pdf",
-      "pdfSha256": "93a8ceea7041eb6711bdc83937a3988fa7384bdf72b895e0e0d476bae2db563d"
+      "pdfSha256": "ab0cebf8306e91019ca57a854f8c58f501d2519f01c85ff3783edabd5cec7af6"
     },
     "trumen-lmfs": {
       "file": "ficha-trumen-lmfs.pdf",
-      "pdfSha256": "ecb604f25be488286bc3263dc1c3a0c4186e8affd64a92d99d5e71836427771c"
+      "pdfSha256": "2f2dfab304daa6de1f3a46357b5d9ccf0388aa45620acc7f29f668da54073a02"
     },
     "trumen-lmc-14": {
       "file": "ficha-trumen-lmc-14.pdf",
-      "pdfSha256": "02314a188aa46e9eeb01ec88d5a0192504cf383e1e70d2399cf8970475d1a26b"
+      "pdfSha256": "b47a14798643f59c28a48f4d04598e22690a3a604c49cbf0a597cd62d1bdcca2"
     },
     "trumen-tlc": {
       "file": "ficha-trumen-tlc.pdf",
-      "pdfSha256": "9fb6f131230d91d07f085238b5445bc3c2067364f8f14177bf686c82cdf98e15"
+      "pdfSha256": "a3add91d05cedf352774fae67045b7913ffaa388d934f8bb52def565f05070aa"
     },
     "trumen-tlh": {
       "file": "ficha-trumen-tlh.pdf",
-      "pdfSha256": "9c42c3812d1921bc65306f5d007708225f17e863c18ddbd498ecd7c6d13a56d9"
+      "pdfSha256": "64944f29dbb37b031ce48db6e37fe55fa84746c14f21de65c67a62bcef799220"
     },
     "trumen-tlr": {
       "file": "ficha-trumen-tlr.pdf",
-      "pdfSha256": "a89b5d6b8bfde2e72bf6869058607c6248afb6a1f141bc9c88349e0d6602926b"
+      "pdfSha256": "ab771656a741c4886ae3c4f290609cc95422e0bc5ed4df4eca473e2455a14cee"
     },
     "trumen-tlu": {
       "file": "ficha-trumen-tlu.pdf",
-      "pdfSha256": "5966366a7dc26e1d8b46848ada0abf8e87c9068f68de607c47ca4a9e4413681a"
+      "pdfSha256": "d432cffa5819f7b16438a6294c64fc78d15831ddb030e98ce65c1790983135fb"
     },
     "trumen-tlcf": {
       "file": "ficha-trumen-tlcf.pdf",
-      "pdfSha256": "39c97030f9278052bb7e7028f91fcdb594e9df3b39028ef8c10268a4b807e16b"
+      "pdfSha256": "7b5d17c1b078c04b833b7095b9eb9e8cfab2e92c2e1b036a9a91535bf83459f7"
     },
     "trumen-tlr31-tlrg": {
       "file": "ficha-trumen-tlr31-tlrg.pdf",
-      "pdfSha256": "468fa96fd33dbb3876a725d05d2ee4299aeab589d3886e6fcb9f7b513cb1b070"
+      "pdfSha256": "ee96d82c174d6466c3ebf2f09d8bc77152f727137f7b9395c8ac7de376d9c91c"
     },
     "trumen-tfp40c": {
       "file": "ficha-trumen-tfp40c.pdf",
-      "pdfSha256": "019e3407d0b523f92a767798126edd9178bd5474a7f904e5a88ea5b124a014b0"
+      "pdfSha256": "f7e882ed23a32537f3b57b681abb7cfae6d752edcb518950ca95299f59d9fb68"
     },
     "trumen-tfp40s": {
       "file": "ficha-trumen-tfp40s.pdf",
-      "pdfSha256": "967975249c370830468746d29f175fdf987119912a2548365ac10fb23bb32e19"
+      "pdfSha256": "7cbc31692dfd3d46999a9a8e20aabbb0c3dad214c8e7a8a2924b5dbbed715f02"
     },
     "trumen-tfp310": {
       "file": "ficha-trumen-tfp310.pdf",
-      "pdfSha256": "d75001c348c2d15f21e186725e58d07705e05f596d4b18c03f4d4c696481d583"
+      "pdfSha256": "b4345f48256550bc7fdf273cca7e42b79793fd95aabcc9d4c97fe8354ec3683e"
     },
     "trumen-tfps70": {
       "file": "ficha-trumen-tfps70.pdf",
-      "pdfSha256": "790b7764c388dba2f34b5ac90de9f8fdf15aee329bbd80967b199f1c5e15e350"
+      "pdfSha256": "62a610152550b90683f0b9d9f1927d1a4add5719fa0556bd6a1c8a8a9d8dd2c3"
     },
     "trumen-tfdp70": {
       "file": "ficha-trumen-tfdp70.pdf",
-      "pdfSha256": "656e30d0fe4c339fdff679ff12e256bd7afb0de8b2007b2a7021609423846291"
+      "pdfSha256": "33e34dea3b9f5d28b35b42cb4da3c3b8518b1d243d69c19855c28da87160f2f9"
     },
     "trumen-tfp40t": {
       "file": "ficha-trumen-tfp40t.pdf",
-      "pdfSha256": "7399c33346f9eed087e7d5b8242a3d02efa6c05c4efaeb61d787dca3fcd28805"
+      "pdfSha256": "95503bdd4b825f888ea95cb4c670075a2a76d92c72ce221f378d074dd2f6166b"
     },
     "trumen-tfp300": {
       "file": "ficha-trumen-tfp300.pdf",
-      "pdfSha256": "2289d4eac735767a6d64dea9f17fd4973003a1b96d530be766679c3cb31c746c"
+      "pdfSha256": "df4e5bc8aa311db59cd55dc122a31cf7b108dd12000b1481afdb9d609260d6ec"
     },
     "sino-inst-electromagneticos": {
       "file": "ficha-sino-inst-electromagneticos.pdf",
-      "pdfSha256": "d1eed82b30713751699d19f8a67301fb7b87d729f0c55fef235c4c447671b8f4"
+      "pdfSha256": "5766f5cb7231660ba88d125de497b9289380565c7b86c2d9d35d1ad90dc37539"
     },
     "sino-inst-turbina": {
       "file": "ficha-sino-inst-turbina.pdf",
-      "pdfSha256": "b9d401f8edc7de36a361e1a4cb68d9a7cd1e47d70a1239b9b1affd375df2f8f7"
+      "pdfSha256": "6e7802bc8d6a490106db34c983d13add79c527ce9c3781b9a75cdb93bbbac15f"
     },
     "sino-inst-rueda-paletas": {
       "file": "ficha-sino-inst-rueda-paletas.pdf",
-      "pdfSha256": "f1f372ac8ed3ad3f4d4c72396f03143c0c9649394f073f12ce010b6cd0456426"
+      "pdfSha256": "c86041a0d584cc2de0611a693e6e3d9284b7d1847e105acc04b3a778c9b15679"
     },
     "sino-inst-vortex": {
       "file": "ficha-sino-inst-vortex.pdf",
-      "pdfSha256": "08c775b1234aecdd753058098e499fcde6d1604ad5bcd3837e31b0ba525fa570"
+      "pdfSha256": "17645f505771ed1eeec27a122a1613255f4eeddabff368c71fafed8667705a52"
     },
     "sino-inst-ultrasonico-clamp-on": {
       "file": "ficha-sino-inst-ultrasonico-clamp-on.pdf",
-      "pdfSha256": "ce1dec430552e2fbfb3fa72333b925a80e2259e1ee1913af5be87695e99b805c"
+      "pdfSha256": "f962baf3607ab51b5e5d7fbae0eadcbc3ec949a4e07a4621c9ec059cbf38f31b"
     },
     "sino-inst-ultrasonico-portatil": {
       "file": "ficha-sino-inst-ultrasonico-portatil.pdf",
-      "pdfSha256": "e1f387d055fc59a59cd67ed2e6508b82523cbcaade57fba1a5b1c2704e9b4ca0"
+      "pdfSha256": "3b623af4e6508b800cc720f8ee2294f9c6ca34a295d44e48146b109b61c8f4e9"
     },
     "sino-inst-ultrasonico-doppler": {
       "file": "ficha-sino-inst-ultrasonico-doppler.pdf",
-      "pdfSha256": "4461b9ec3f327b3a38efac0ab6d64217e2e29632e43cd7a648848cd58c6a04b3"
+      "pdfSha256": "972150b14403a17cb5c67e0bb12f8767fe05978c33914e1735fc15c7e3220328"
     },
     "sino-inst-termicos": {
       "file": "ficha-sino-inst-termicos.pdf",
-      "pdfSha256": "61761772f7cef425b459b67ff10b8d6282da3ccc7732f4d6aa3421f104f15fad"
+      "pdfSha256": "925cc67627a7d23a44550dab83bff03479670ef601fde1397ef5956987b3e7db"
     },
     "sino-inst-desplazamiento-positivo": {
       "file": "ficha-sino-inst-desplazamiento-positivo.pdf",
-      "pdfSha256": "c43e00f1fa4ae1c5c2a7b5375e8287285c97aeccc3d20e0e81838fa3af60874e"
+      "pdfSha256": "db386a2d41eb233b200d8bab6b76cb4a22b87234464c37c9e8998bb75e31aedf"
     },
     "sino-inst-presion-diferencial-caudal": {
       "file": "ficha-sino-inst-presion-diferencial-caudal.pdf",
-      "pdfSha256": "b22d1c9404c1ccc357b705baff05736698f182a093c36f744826cdcc30b0bcdf"
+      "pdfSha256": "2ad03af7cd3c7c944a5446a490e1e5e3ab95dd6cfd580c9ef3f81c61d7457184"
     },
     "sino-inst-multifasico": {
       "file": "ficha-sino-inst-multifasico.pdf",
-      "pdfSha256": "49c229ecdeb0e67e80d9ebe557e6d45f8a02624847b8882b9b5c248550af5efe"
+      "pdfSha256": "9ff3ad3ff3876e44640e78c7646805066a727ed898d31495c8c03d4a8db84aff"
     },
     "sino-inst-canal-abierto": {
       "file": "ficha-sino-inst-canal-abierto.pdf",
-      "pdfSha256": "87bfe4886db46175be6075c73a41f51594d0bab91a1d377b9788b2bb2c6d5c86"
+      "pdfSha256": "7f0f31a6dd05738e6e421ba20e0c4d3cdf9dc0be8bc1a2b386d428b09e37087d"
     },
     "sino-inst-switches-caudal": {
       "file": "ficha-sino-inst-switches-caudal.pdf",
-      "pdfSha256": "36632be8e01c320f0fb443d1022a639877774a66a033c3147bd366dc04bc1387"
+      "pdfSha256": "82210b1ada078d0f9ab5f0fdce43a2944bd8ade3945071d44d29165e49db5e84"
     },
     "sino-inst-radar-80-ghz": {
       "file": "ficha-sino-inst-radar-80-ghz.pdf",
-      "pdfSha256": "9edb9450f10cce83c8d02ad0e7db03505b7bceb14cbc070ccab34fa8bfaa767d"
+      "pdfSha256": "4dc81d84917b6c4842eead294f61c2b62642d9b6f39e6031baa2856caa19a4ad"
     },
     "sino-inst-radar-26-ghz": {
       "file": "ficha-sino-inst-radar-26-ghz.pdf",
-      "pdfSha256": "3a621cec36fca00839f81c351a362349939025db64cfeea81d00efb517bd174f"
+      "pdfSha256": "d88f674c45dd403b925eb1518cdc5567682b219574db7817210b5a1fe70a5893"
     },
     "sino-inst-radar-guiado": {
       "file": "ficha-sino-inst-radar-guiado.pdf",
-      "pdfSha256": "d58a834b7fb7df592348f788f2e87606eda2c8bcce7642cc53e9b5ab3be00f77"
+      "pdfSha256": "40fe96f4795af548362ec81ec929ae26c34b58d3f570b27d76ecadc475ff6c1d"
     },
     "sino-inst-radar-agua": {
       "file": "ficha-sino-inst-radar-agua.pdf",
-      "pdfSha256": "d86073785546e52ee9dd58ac8d6f80da757c8a804827e0a769d8f76fe3eb5146"
+      "pdfSha256": "1f15ad6ac06532887248970a0593f78522e9a58e2055c2254c5251dde6c33b84"
     },
     "sino-inst-radar-3d-silos": {
       "file": "ficha-sino-inst-radar-3d-silos.pdf",
-      "pdfSha256": "29a1823e098230ecb5c5def8c119b5faf63c17d630a47945f2e76b5ff9ee426c"
+      "pdfSha256": "33657d7d88817b8e73000fe0c6f9c4cd6e5d5cf62b4281fd5a8ef21816df906d"
     },
     "sino-inst-nivel-ultrasonico": {
       "file": "ficha-sino-inst-nivel-ultrasonico.pdf",
-      "pdfSha256": "0fb199353cb7d31cd4288bba68f7f5049437faf40b4168d1a1fa8763a1400765"
+      "pdfSha256": "04a40718c6a1df712094d798c626a24d893e4c52f85b4bcbc6b79aa03f7d13e3"
     },
     "sino-inst-nivel-hidrostatico": {
       "file": "ficha-sino-inst-nivel-hidrostatico.pdf",
-      "pdfSha256": "e2c79f269bdd0ea02c755676e7f9364021349723b7cdcabcd82f3e8e6c06a73c"
+      "pdfSha256": "1961e47c34e4afc4766cd1cc0e9662322a5539bda21e6eea575ce0369f94e658"
     },
     "sino-inst-nivel-magnetostrictivo": {
       "file": "ficha-sino-inst-nivel-magnetostrictivo.pdf",
-      "pdfSha256": "fba38bbf8f2b0c8b80fd6370c48758f086707ab90adce6b90947e080cf412b2f"
+      "pdfSha256": "a02a6bb0a30927fb258b27efc37ffc54690f0b001228e57650c55fe5c9e65913"
     },
     "sino-inst-nivel-flotador": {
       "file": "ficha-sino-inst-nivel-flotador.pdf",
-      "pdfSha256": "be37f53ce967ca8e4209b1911ce71aed699113e4511aea66b630b0305d664717"
+      "pdfSha256": "416e0cac2a8abe40909ed72ee27760c656e7c6f0937aa295f408091e12946065"
     },
     "sino-inst-nivel-capacitivo": {
       "file": "ficha-sino-inst-nivel-capacitivo.pdf",
-      "pdfSha256": "5891a8fea4928bf30c43e97c3f315dde627db7518292e86880f7a5f7bfdf62f0"
+      "pdfSha256": "2d3c5974795db9b64230d6c82c87a0c799a050697061f25cd86a9abb9dc58d3d"
     },
     "sino-inst-switches-horquilla": {
       "file": "ficha-sino-inst-switches-horquilla.pdf",
-      "pdfSha256": "d9f91b5539fb6256c3c8106ad1809880eb89e3eaa4da3d3be9d4a6e99c4592c1"
+      "pdfSha256": "a203aedf5cbc0b1de4ba888aadaa36178965ad2395029a4beea4fa9ae7a18546"
     },
     "sino-inst-switches-paleta": {
       "file": "ficha-sino-inst-switches-paleta.pdf",
-      "pdfSha256": "1d55d320490ebc394e6da699f81fab8eb4b2ed957ab4692a448d24df2f3b9438"
+      "pdfSha256": "936a1a819d07f53ca6d4c6ec398e6c5b43bca0b1d5c806784a91857551115645"
     },
     "sino-inst-switches-admitancia": {
       "file": "ficha-sino-inst-switches-admitancia.pdf",
-      "pdfSha256": "5b7b26b3d1fe59a0bf2d3495e908016ec74868d69331d46c9191af5c4f7af5ae"
+      "pdfSha256": "95494f8ae50e0d0ae62d73a8abc09054feed4e68dec62f6622bc835cac6b7093"
     },
     "sino-inst-switches-capacitivos": {
       "file": "ficha-sino-inst-switches-capacitivos.pdf",
-      "pdfSha256": "3bb665a9329ae5e549e79e3a18dbcd8a883420fa7f1d8a1653bff7a1d70810ee"
+      "pdfSha256": "ff5cec597f444f65601954a21ceb8ed3da0d51b1e62126235b962cdcc3476680"
     },
     "sino-inst-switches-conductivos": {
       "file": "ficha-sino-inst-switches-conductivos.pdf",
-      "pdfSha256": "7a77eeb18a8a89aa64627bbdb8d0f921727015597a67e28452fd1d0c0dd51ea1"
+      "pdfSha256": "5fdb71a7ce417db22500f8a73c32951d96663a2775b3b27f6de308cd6f684699"
     },
     "sino-inst-presion-industrial": {
       "file": "ficha-sino-inst-presion-industrial.pdf",
-      "pdfSha256": "9cb3d125943ddfc192e7d98c87e535df3c66715507865470c8ace3fea7212db0"
+      "pdfSha256": "c640ff64b6e848c9e2498444aa64bb4793754d4b8441c47dbb3a4d43032c4320"
     },
     "sino-inst-presion-diferencial": {
       "file": "ficha-sino-inst-presion-diferencial.pdf",
-      "pdfSha256": "af1c75716193d940caffbc2fbc8f83d8ea993d7d6656e34a23bb007cacd951b3"
+      "pdfSha256": "ba767174af50308d58fcdb36daa652b693c1e14a483807fbca56a12f61fbcd99"
     },
     "sino-inst-presion-absoluta": {
       "file": "ficha-sino-inst-presion-absoluta.pdf",
-      "pdfSha256": "66a7e45d100443c9e27ef75e783bb9115cbb2b463ba02215190a6e6d17e26367"
+      "pdfSha256": "98a256315ff9ee9fb718f165d6c5d5b66e3dd0acd94d4df21672f1422b41b093"
     },
     "sino-inst-termocuplas": {
       "file": "ficha-sino-inst-termocuplas.pdf",
-      "pdfSha256": "121f551fc0d7e5a1f2aa2f5b85b6922ab9f3f877edba597f1081791d37e437e8"
+      "pdfSha256": "7d9eff8ee9bd71612714c9e5757bec536a53037594e488c9ec83c064066d3459"
     },
     "sino-inst-rtd": {
       "file": "ficha-sino-inst-rtd.pdf",
-      "pdfSha256": "fe499d4cd5f238e7ad9e2e434fa0c43c6369ff62e3200116cbcd0fd593fcab43"
+      "pdfSha256": "282317f37884df4f2113925f7c41b4173d2f8b35581d114e294addcc48414eaf"
     },
     "sino-inst-densidad": {
       "file": "ficha-sino-inst-densidad.pdf",
-      "pdfSha256": "49499ec30ad3154b4b042bc4265a2a6cf02f384e371f747fa19a0c8a29f0da60"
+      "pdfSha256": "76efe00e13825952630566924713028a8b9406abb4ddddf236a8c12b0addea74"
     },
     "sino-inst-concentracion": {
       "file": "ficha-sino-inst-concentracion.pdf",
-      "pdfSha256": "da778dca3a904516e013323b44b62b83b6defaa11d4a49fbaf26c16bd031105d"
+      "pdfSha256": "e20a3dc73d269b8836190d815678d476ff6bc3a85d769572978e2c13a50af62b"
     },
     "sino-inst-viscosidad": {
       "file": "ficha-sino-inst-viscosidad.pdf",
-      "pdfSha256": "7555727f76e167a17576b4b6ac0ac9e5bd7e60265b18b6933c111683f46e22d2"
+      "pdfSha256": "b219ce4be8be577441de5f30265f8bad9533b527940d936c88d06bfe86667bbb"
     },
     "sino-inst-torque-dinamico": {
       "file": "ficha-sino-inst-torque-dinamico.pdf",
-      "pdfSha256": "be0ee41d61b3318886f6f2790db5525497b7afa9e432f654158dabc520d311ba"
+      "pdfSha256": "2c85691fcab5d5393433b56e5bb10016458eb19f2eb8f89310d593ff646ce974"
     },
     "sino-inst-torque-reaccion": {
       "file": "ficha-sino-inst-torque-reaccion.pdf",
-      "pdfSha256": "74c4f7e3409fe493ec934e394a701f6099dec89a6e433f13d9683b1640c44bdd"
+      "pdfSha256": "43e27a783f00d992380825a2d4a04d468f4a3d6959db29d36e93c93c5b15d7a8"
     },
     "endress-promass-f300": {
       "file": "ficha-endress-promass-f300.pdf",
-      "pdfSha256": "39068e917536f40cac4ab8516b2d0be73e5d11f83d4e140cb88d96feb5ae0e32"
+      "pdfSha256": "7a980ae0a874ca7717c2dbddcc0a9eccf4e37b74edd5e49629c6df4675707136"
     },
     "endress-prowirl-f200": {
       "file": "ficha-endress-prowirl-f200.pdf",
-      "pdfSha256": "d8d586bb03befe8153a389abacaa0066638f9ff9ea55cc8181bd168ac6ce1c9a"
+      "pdfSha256": "b7690b8e9f59ae011f038f6ad8d798b42c20686131c4bc38e8c93e4efe8e09ea"
     },
     "endress-t-mass-i300": {
       "file": "ficha-endress-t-mass-i300.pdf",
-      "pdfSha256": "6634283dde78bbb309e925ffa269cd724fcb474908132fde67ecc13232a8a7cf"
+      "pdfSha256": "d971efa955926268b697de7503377a9f8563dfac20dd1ddd9dda3af9d3b94494"
     },
     "endress-prosonic-p500": {
       "file": "ficha-endress-prosonic-p500.pdf",
-      "pdfSha256": "da48e31bfc4fa90bbd888aadbb83959661ae7c7606defcc0d69ad5e2ebb6ff16"
+      "pdfSha256": "64a238c51d5c32e5d8feba65da0dd73153f0847e4eb0342682b8d1225a14d4fc"
     },
     "endress-micropilot-fmr60b": {
       "file": "ficha-endress-micropilot-fmr60b.pdf",
-      "pdfSha256": "ae44146ce08709f223010c91a9f9732547b57c05adf1f64c2f1eb552e1988e38"
+      "pdfSha256": "4361856676ad05260678a23074221c84dfb02d131d6358d1db0edbabb44a926f"
     },
     "endress-levelflex-fmp51": {
       "file": "ficha-endress-levelflex-fmp51.pdf",
-      "pdfSha256": "d64f060e1212bf7d01ca90ebac16fb7d75f3e51749227a4290365c18b8fe752d"
+      "pdfSha256": "2b5d9f1f9740f5bcb247abc3bfd446cbd1738a65a11e4d97427ad12df1767a7e"
     },
     "endress-cerabar-pmp51b": {
       "file": "ficha-endress-cerabar-pmp51b.pdf",
-      "pdfSha256": "94433ce20fb059a9b6c88979aa6ac4824a3563693ca6bd362d04f93ef5ac69a0"
+      "pdfSha256": "f65f3aea21a37dae1d3897222b5c7ee28cabf45467977a620f726e3f33c0a7d8"
     },
     "endress-deltabar-pmd75b": {
       "file": "ficha-endress-deltabar-pmd75b.pdf",
-      "pdfSha256": "07e9a7f8f51012e68410bef2a7ad290c4816e70c90ee699396c088ae395894b2"
+      "pdfSha256": "066684e856466d0639bd5f9f7e272f32d2bf9c311844875700d77ee677202d1c"
     },
     "endress-memosens-cps11e": {
       "file": "ficha-endress-memosens-cps11e.pdf",
-      "pdfSha256": "48d48a8194ab6a0f1834f072a9b6f9a564fc8ce32d174db1166c61d991712b93"
+      "pdfSha256": "eedfda726d5874cc384cd95956319e316738bff6d939d22cbd67d9f48d51fed5"
     },
     "endress-memosens-cls82e": {
       "file": "ficha-endress-memosens-cls82e.pdf",
-      "pdfSha256": "e9db485502afcae745b99e33021cb6d78035aad4c37f1c1799cc13aa9e0cbb2b"
+      "pdfSha256": "16d9cdce733961c61ecb69f10704cf20d905d03e077503d756219b8c2a65219e"
     },
     "endress-oxymax-cos61d": {
       "file": "ficha-endress-oxymax-cos61d.pdf",
-      "pdfSha256": "6eb810bdea30b8ec3de15fd58bb4b62e3826958132f323446ac43a76a3fb8720"
+      "pdfSha256": "4b26300355c565939ab4bcc352dd56c4690a4f2d18f463d4767824129b4b3406"
     },
     "endress-turbimax-cus52d": {
       "file": "ficha-endress-turbimax-cus52d.pdf",
-      "pdfSha256": "82220c1bf7235d9001b0cfeade2f4ad86b04c991941353456cb09c9c495b8536"
+      "pdfSha256": "b8d28e680ab311bf321c244ef370a620d78bec9734849678119075d84e42c6cf"
     },
     "endress-memosens-ccs51e": {
       "file": "ficha-endress-memosens-ccs51e.pdf",
-      "pdfSha256": "05094f6abe89e8e6555fcdb176212c5f71de6f9617f709b3bad7e45210ea3b45"
+      "pdfSha256": "471a3e59473a1b65431e49aadcbf2c194a70bff5782f7d513126589161fb10a3"
     },
     "siemens-sitrans-fm": {
       "file": "ficha-siemens-sitrans-fm.pdf",
-      "pdfSha256": "956825cd2961f077f8a51ff497adf886df700516940fb181483c51d273467e42"
+      "pdfSha256": "a8731bbb9f9496ded8920cc6ceac8189fea793b95e87ccb511bca7dfecd9e3c3"
     },
     "siemens-sitrans-fc": {
       "file": "ficha-siemens-sitrans-fc.pdf",
-      "pdfSha256": "59087f6770ef3274719fb072a9f280967b29144f60fc7f9ae9e30303af52a763"
+      "pdfSha256": "2d5c893560808c59f3760187a5fdc4d2326bb91f5bf84825a9467776f2a2f6c0"
     },
     "siemens-sitrans-fs230": {
       "file": "ficha-siemens-sitrans-fs230.pdf",
-      "pdfSha256": "918376491edc9a38e63833debe735aa57be9f10dbfb1e83a7f4aa62822d46773"
+      "pdfSha256": "0e89228496276fda34441eb7c290c72bf62f154be33a152d467ef53d2c38878e"
     },
     "siemens-sitrans-fx330": {
       "file": "ficha-siemens-sitrans-fx330.pdf",
-      "pdfSha256": "2ffdea5cfe0b8397b21959d3fce16ab20f3e9d584bbfb11f604f0a89710c3947"
+      "pdfSha256": "efad14929c04a7b60e80433b43417130f44609b1a943ea69ce853970982608d0"
     },
     "siemens-unified-basic": {
       "file": "ficha-siemens-unified-basic.pdf",
-      "pdfSha256": "ba5d738cc63369fe3a340662728b8c001202f5d3752e101ceee16078a9023be7"
+      "pdfSha256": "a43fb1bece6849e98cda87aa8a5af584e893d28d8ff68c21a7f03798efffaaa2"
     },
     "siemens-unified-comfort": {
       "file": "ficha-siemens-unified-comfort.pdf",
-      "pdfSha256": "6f19260d128043e5fb68862aaba98c6514898e85f86d26f9761bdd9c10d1b779"
+      "pdfSha256": "a2ff1d1dff6300409b9603738abc3f0753b3b84f978012c13a7fa8a1cae31677"
     },
     "siemens-simatic-s7-1500": {
       "file": "ficha-siemens-simatic-s7-1500.pdf",
-      "pdfSha256": "b244dc9a8916f7299c4d14cba29110c2ba84e3784249e07e3a3f2a1a8026ccc8"
+      "pdfSha256": "f32bea7c82888b37dfee32b587b7f852154a7636ad46bb8a3a1b8f93171e2013"
     },
     "siemens-sitrans-p320-p420": {
       "file": "ficha-siemens-sitrans-p320-p420.pdf",
-      "pdfSha256": "0223c9a4af6770365db0c8566273009f64c83417136f51baa726617a69a2f459"
+      "pdfSha256": "cb6264e63e214809ca05b381a0d829e9344181c3265a062c7db2f697842e017b"
     },
     "siemens-sitrans-lr500": {
       "file": "ficha-siemens-sitrans-lr500.pdf",
-      "pdfSha256": "73d2287c00f07d5da79cbbdc59faf637319f3be9669384b134bda45e94770c88"
+      "pdfSha256": "24b22ceab5c928b9f03c68b47dc22f2cd9219211a74ac3fecb37141b5b745954"
     },
     "yokogawa-admag-axg": {
       "file": "ficha-yokogawa-admag-axg.pdf",
-      "pdfSha256": "c07db1d35ac30e39a98bb8194e8064b04b5e1f9122e997cec547f1808a2e48d8"
+      "pdfSha256": "61cac314f1ac0670e21aa43800f03a41b0d97d94856127f6f55a150df30dab43"
     },
     "yokogawa-rotamass": {
       "file": "ficha-yokogawa-rotamass.pdf",
-      "pdfSha256": "363d5f9cb890af9c58e6147a40e0d4614c038175531a8cf52555c7261aab97e8"
+      "pdfSha256": "092a880a9d2605013ad78f11d3a3f54660fcbe6110c533691a9fff7a2eb53832"
     },
     "yokogawa-vy": {
       "file": "ficha-yokogawa-vy.pdf",
-      "pdfSha256": "7d86cd33df834d27a80ce06a2833bfa911e997d96fc35af22817814837d2bf94"
+      "pdfSha256": "64be3b5fb2277c019c2f291eaf594ac1f3c02ebbfd6e054395dd9a465e95e182"
     },
     "yokogawa-flxa402": {
       "file": "ficha-yokogawa-flxa402.pdf",
-      "pdfSha256": "97b875cee1bbf62f78740bd9e6b4c417274e9460fcefa0decfca30e32681f403"
+      "pdfSha256": "6adf271988bf9cd1d376b41b2530e55da11536bed014e4a468a0d10524376976"
     },
     "yokogawa-flxa402t": {
       "file": "ficha-yokogawa-flxa402t.pdf",
-      "pdfSha256": "193f708d72fb2af3f50ecc33f1115954f5432a18493e14eb9d78bb975af4fd85"
+      "pdfSha256": "ea0bbf745c241bd848bf5278036198712d3d9fb943fe4d463e578418f73824c5"
     },
     "schneider-m241": {
       "file": "ficha-schneider-m241.pdf",
-      "pdfSha256": "b5d67ca6254ba6b279851b72c6a5b08811c88a22d13ffba7d6d88eabf6547143"
+      "pdfSha256": "2b0abfc9fa398d18a3d7a4e65ed06d2c3a82d3b89e9ce6b1ccb66a425b89c602"
     },
     "schneider-m251": {
       "file": "ficha-schneider-m251.pdf",
-      "pdfSha256": "b56ff2301743feef63c6861ed3efd9078838a06267410c5b0d2c820a494f2ea6"
+      "pdfSha256": "d77f1f2c4d77a9a58fb534caa0e74d7d7029485dd738fb1fdf6d0eeea07d423e"
     },
     "schneider-m262": {
       "file": "ficha-schneider-m262.pdf",
-      "pdfSha256": "e5da7e9dabcdbd300aa6053d57c058081037a940280a5da13378131ccdf6db3e"
+      "pdfSha256": "aaf04d51700a01e757b529ffa1c95e0157c5212d83a6018cc6b8a0dd82738f0d"
     },
     "schneider-harmony-gtu": {
       "file": "ficha-schneider-harmony-gtu.pdf",
-      "pdfSha256": "949ea52d7219671e6752368b4f87d766c1d4b7a16d231ab391682a370cf61439"
+      "pdfSha256": "03c16e13bdc91319e93bcdea03cb15087f96cd31cc3df8d905519c61f5c5d9be"
     },
     "siemens-sitrans-lr100": {
       "file": "ficha-siemens-sitrans-lr100.pdf",
-      "pdfSha256": "2d1e03885823ee3c0495a445e925038b58ef9c5fef32cab880158a65d5ff71a1"
+      "pdfSha256": "0a8ebe32fa2c0c18839197982ce5f554742644527b9246d8e815878ffc4c3f36"
     },
     "sino-inst-mfc": {
       "file": "ficha-sino-inst-mfc.pdf",
-      "pdfSha256": "6becf79687d946b5626b07316a5c513a1a2df8a30e29b03bf8a5baf7f83d7cbe"
+      "pdfSha256": "5dc8f36c7868f901aa79dd3026a42962f99a4f6114d7ac5e070397da23cebb85"
     },
     "sino-inst-caudal-solidos": {
       "file": "ficha-sino-inst-caudal-solidos.pdf",
-      "pdfSha256": "2de227d9715ea1e1e7d061873d36f7bd322f2d3ae93ed126be256b4466cfbd66"
+      "pdfSha256": "885ea68ffd9e9d197a11e7c029bf4a9dee3328951726201846feea79698a016f"
     },
     "yokogawa-ejx110a": {
       "file": "ficha-yokogawa-ejx110a.pdf",
-      "pdfSha256": "ac668d29cb59a72b607ce6980327e3a80ef3fa35b1ff7dcc817834551e3823a9"
+      "pdfSha256": "19a211a4830a6940f37fe6651a698435d95198ca4186969a2df8d403d10a4790"
     },
     "yokogawa-ejx510a": {
       "file": "ficha-yokogawa-ejx510a.pdf",
-      "pdfSha256": "6113a8c6743134b8daad8961293bde263cbb209712cd856761b641a606b15c93"
+      "pdfSha256": "c26f93202f3b421792f5068bc4c0d373e685754163c17e69965af860e854520b"
     },
     "instrumento-qa-fff78eec": {
       "file": "ficha-instrumento-qa-fff78eec.pdf",
-      "pdfSha256": "740f5b8f5b7a91bce41e74676e35af18695ec257dba72083ee01c4bfce177432"
+      "pdfSha256": "d91ef8099197207fdfbde314b138982b2fd61fac328ee6f8249f1b91fbc34517"
+    },
+    "instrumento-qa-fff78eec-copia-e67edc79": {
+      "file": "ficha-instrumento-qa-fff78eec-copia-e67edc79.pdf",
+      "pdfSha256": "523b51f5785026517aba3b32257db873b2b5bbd206a777db8695d59c18191741"
     }
   },
   "generator": "scripts/create-instrumental-sheets.py"

@@ -7494,5 +7494,86 @@
       }
     ],
     "videos": []
+  },
+  {
+    "slug": "instrumento-qa-fff78eec-copia-e67edc79",
+    "active": true,
+    "formatting": {},
+    "name": "Instrumento de prueba RHAM6A",
+    "family": "Presión",
+    "brand": "i-Solution",
+    "series": "Configuración QA",
+    "model": "SM315TGP4SF22AM7M4Fa",
+    "summary": "Instrumento de control de presión para comprobar la publicación de la ficha RHAM6A y su inclusión en el catálogo.",
+    "description": [
+      "Transmisor inteligente de presión para el monitoreo de procesos industriales. La configuración SM315TGP4SF22AM7M4Fa ofrece un rango de −1 a 10 bar y señal de 4–20 mA con comunicación HART.",
+      "La alimentación de 24 VDC y la conexión roscada G 1/2 permiten evaluar su integración en líneas de proceso y sistemas de control SCADA o PLC."
+    ],
+    "features": [
+      "Salida 4–20 mA",
+      "Comunicación HART",
+      "Alimentación 24 VDC"
+    ],
+    "applications": [
+      "Monitoreo y control de presión en plantas industriales.",
+      "Integración con PLC o SCADA mediante una interfaz HART compatible."
+    ],
+    "parameters": [
+      [
+        "Variable",
+        "Presión"
+      ],
+      [
+        "Modelo",
+        "SM315TGP4SF22AM7M4Fa"
+      ],
+      [
+        "Rango de la configuración",
+        "−1 a 10 bar"
+      ],
+      [
+        "Precisión publicada",
+        "0,2 %"
+      ],
+      [
+        "Salida",
+        "4–20 mA con HART"
+      ],
+      [
+        "Alimentación",
+        "24 VDC"
+      ],
+      [
+        "Conexión al proceso",
+        "G 1/2"
+      ],
+      [
+        "Presión estática máxima",
+        "15 bar"
+      ]
+    ],
+    "selectionNote": "El rango y la conexión indicados corresponden a la configuración presentada. Consultanos para verificar el equipo adecuado y solicitar su documentación.",
+    "searchTerms": [],
+    "imageAlt": "Transmisor de presión Smart i-Solution",
+    "measurement": {
+      "id": "presion",
+      "name": "Medición de presión",
+      "principle": "La presión actúa sobre un elemento sensible y el transmisor convierte su respuesta en una señal eléctrica. La selección distingue presión relativa, absoluta o diferencial.",
+      "selection": "Tipo y rango de presión, sobrepresión, temperatura, compatibilidad química, conexión y señal de salida.",
+      "diagram": "pressure"
+    },
+    "brandId": "isolution",
+    "image": "panel-f20e9d652a90d154c848",
+    "gallery": [],
+    "documents": [
+      {
+        "id": "documento-1",
+        "title": "Manual QA verificado",
+        "type": "Ficha técnica",
+        "file": "manual-qa-9e024c.pdf",
+        "formatting": {}
+      }
+    ],
+    "videos": []
   }
 ]

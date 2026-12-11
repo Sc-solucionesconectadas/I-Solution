@@ -1,6 +1,6 @@
 {
-  "contentSha256": "ffcab69d67fbe925633b6cbf750c425cf1e4d22be81638d23c63464346e3d24e",
-  "pdfSha256": "c29b4f8ee3df782087be61dbbfc2f2b0c8f3053b62b7bda3c3280547adc05728",
+  "contentSha256": "5392754db191ba934576d773c7c2d6832001e049cea715f07ee9ed69e9b0c5b2",
+  "pdfSha256": "d2901f539ca678961666accc819862d3f8ba59fef0aa0bdc7146304311fb6876",
   "indexPages": 5,
   "productPages": {
     "caudalimetro-electromagnetico-sanitario": 7,
@@ -100,6 +100,7 @@
     "yokogawa-ejx110a": 55,
     "yokogawa-ejx510a": 55,
     "instrumento-qa-fff78eec": 56,
+    "instrumento-qa-fff78eec-copia-e67edc79": 56,
     "analizadores-liquidos": 57,
     "analizadores-cloro-libre": 57,
     "endress-liquiline-cm442": 58,
@@ -140,7 +141,7 @@
   },
   "servicesPage": 71,
   "pages": 71,
-  "entries": 124,
+  "entries": 125,
   "lines": 118,
   "date": "2026-11-18",
   "generator": "scripts/create-instrumental-catalog.py"
