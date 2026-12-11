@@ -3,7 +3,6 @@
     "empresa-hero": "empresa-hero-industrial-v1.png",
     "contacto-hero": "contacto-hero-industrial-v1.png",
     "equipo-hero": "equipo-hero-industrial-v1.png",
-    "servicio-laboratorio": "servicio-laboratorio-v2.png",
     "servicio-planta": "servicio-planta-v2.png",
     "servicio-calibracion": "servicio-calibracion-v2.png",
     "servicio-automatizacion": "servicio-automatizacion-v2.png",
@@ -224,7 +223,6 @@
         "Consulta por marca y modelo"
       ],
       "action": "Consultar al laboratorio",
-      "image": "servicio-laboratorio",
       "imageAlt": "Diagnóstico de un transmisor de proceso con instrumental de banco en laboratorio."
     },
     "planta": {

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "revision": "177ae6f3-611c-40b6-822d-ea88cf36a00e",
+  "files": [
+    {
+      "id": "up-isolution-56b353fefc8b14d31fdd4e6f0ad00565",
+      "path": "apps/instrumental-solution/assets/documents/manual-qa-9e024c.pdf",
+      "digest": "56b353fefc8b14d31fdd4e6f0ad005653b24cf83ba67f1a8000852016e1edb9d"
+    },
+    {
+      "id": "src-f7198a00ff11ae656a92b5e5",
+      "path": "apps/instrumental-solution/assets/source/panel-8b63c1c118e0f9584b2a.png",
+      "digest": "10c13e6dbdc9bf1adaedfa5dc8bcc35b50a47ac6366864934b34f54b60bb784f"
+    },
+    {
+      "id": "src-a18320797b782cc328335db8",
+      "path": "apps/instrumental-solution/assets/source/panel-b48d89df6fa23e9d70e9.png",
+      "digest": "8c991f67e0c6132545c01decd1c41672b15105d30fe2e148a75a0d346b2709c0"
+    },
+    {
+      "id": "src-28c8f37d8e27c2d96ec0514f",
+      "path": "apps/instrumental-solution/assets/source/panel-dc0a9d2333e156c161f1.png",
+      "digest": "bb8e723d216f4e9eb0e4ae3bf39328fb797f328b82c3abd8b70c6b1d732f5ae1"
+    },
+    {
+      "id": "up-isolution-17577cd1e3103843e51e7eb5d40ec6ff",
+      "path": "apps/instrumental-solution/assets/source/panel-f20e9d652a90d154c848.png",
+      "digest": "f494a0632c47c8b615d2e9ea56f2740dd7be7b54161925becf79b4d638763135"
+    },
+    {
+      "id": "src-c82c74865e72d2e338510e44",
+      "path": "apps/instrumental-solution/assets/source/panel-f5fae8695db44163185d.png",
+      "digest": "077cef32ec851449bfa65f018f590a29888aadd3c106c48e85af610263422272"
+    }
+  ]
+}

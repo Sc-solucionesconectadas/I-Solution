@@ -73,7 +73,8 @@
         "pages": 12,
         "file": "radar-80-ficha.pdf",
         "description": "Características e instalación del radar de 76–81 GHz descrito en este documento.",
-        "source": "https://solution.com.ar/wp-content/uploads/2025/08/80G-Radar-Level-Meter.pdf"
+        "source": "https://solution.com.ar/wp-content/uploads/2025/08/80G-Radar-Level-Meter.pdf",
+        "formatting": {}
       },
       {
         "id": "manual",
@@ -83,7 +84,8 @@
         "pages": 27,
         "file": "radar-80-120-manual.pdf",
         "description": "Presentación de la serie, instalación, conexiones y parámetros por versión.",
-        "source": "https://solution.com.ar/wp-content/uploads/2025/08/IS-espa120-80G-FM-Radar-Level-Meter.pdf"
+        "source": "https://solution.com.ar/wp-content/uploads/2025/08/IS-espa120-80G-FM-Radar-Level-Meter.pdf",
+        "formatting": {}
       },
       {
         "id": "programacion",
@@ -93,7 +95,8 @@
         "pages": 16,
         "file": "radar-80-programacion.pdf",
         "description": "Instrucciones de programación y ajuste incluidas en la guía del instrumento.",
-        "source": "https://solution.com.ar/wp-content/uploads/2025/08/80G_FM_Radar_Level_Meter_Commissioning_instructions1.pdf"
+        "source": "https://solution.com.ar/wp-content/uploads/2025/08/80G_FM_Radar_Level_Meter_Commissioning_instructions1.pdf",
+        "formatting": {}
       }
     ],
     "source": "https://solution.com.ar/producto/radar-de-nivel-de-onda-milimetrica-serie-80-120-ghz/",
@@ -162,7 +165,9 @@
       "selection": "Producto, altura del tanque, geometría, obstáculos, polvo o espuma y condiciones de presión y temperatura.",
       "diagram": "radar"
     },
-    "brandId": "isolution"
+    "brandId": "isolution",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "radar-nivel-26-ghz",
@@ -238,7 +243,8 @@
         "pages": 23,
         "file": "radar-26-manual.pdf",
         "description": "Características, versiones e instrucciones del radar de nivel de la serie 26 GHz.",
-        "source": "https://solution.com.ar/wp-content/uploads/2025/08/26G-Radar-Isolution.pdf"
+        "source": "https://solution.com.ar/wp-content/uploads/2025/08/26G-Radar-Isolution.pdf",
+        "formatting": {}
       }
     ],
     "video": {
@@ -265,7 +271,9 @@
       "selection": "Altura, rango, geometría, producto, espuma, polvo, temperatura, presión y conexiones disponibles.",
       "diagram": "radar"
     },
-    "brandId": "isolution"
+    "brandId": "isolution",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "caudalimetro-electromagnetico-sanitario",
@@ -342,7 +350,8 @@
         "pages": 32,
         "file": "caudal-electromagnetico-manual.pdf",
         "description": "Descripción, instalación y operación de la línea de caudalímetros electromagnéticos.",
-        "source": "https://solution.com.ar/wp-content/uploads/2025/06/2EMF-EN-Electromagnetic-Flowmeter1.pdf"
+        "source": "https://solution.com.ar/wp-content/uploads/2025/06/2EMF-EN-Electromagnetic-Flowmeter1.pdf",
+        "formatting": {}
       }
     ],
     "source": "https://solution.com.ar/producto/caudalimetro-electromagnetico-sanitario/",
@@ -357,12 +366,12 @@
     ],
     "gallery": [
       {
-        "image": "caudal-vista-2",
+        "image": "panel-8b63c1c118e0f9584b2a",
         "alt": "Caudalímetro electromagnético sanitario, vista del cuerpo y conexión",
         "caption": "Cuerpo y conexión al proceso"
       },
       {
-        "image": "caudal-vista-3",
+        "image": "panel-dc0a9d2333e156c161f1",
         "alt": "Placa identificatoria del caudalímetro electromagnético de la configuración presentada",
         "caption": "Identificación del equipo"
       }
@@ -374,85 +383,9 @@
       "selection": "Conductividad, diámetro, revestimiento, electrodos, puesta a tierra y condiciones de llenado de la tubería. No corresponde a gases o vapor.",
       "diagram": "magnetic"
     },
-    "brandId": "isolution"
-  },
-  {
-    "slug": "programador-siemens",
-    "name": "Programador Siemens",
-    "series": "Configuración de instrumentos",
-    "model": "7ML58302AH",
-    "brand": "Siemens",
-    "family": "Configuración",
-    "image": "programador",
-    "imageAlt": "Programador portátil Siemens con teclado de configuración",
-    "summary": "Programador portátil para la configuración de instrumentos de nivel de la línea SITRANS. Consultá la compatibilidad con el transmisor instalado.",
-    "features": [
-      "Formato portátil",
-      "Configuración de instrumentos",
-      "Compatibilidad según modelo SITRANS"
-    ],
-    "parameters": [
-      [
-        "Función",
-        "Configuración y puesta en marcha de instrumentos SITRANS"
-      ],
-      [
-        "Marca",
-        "Siemens"
-      ],
-      [
-        "Referencia",
-        "7ML5830-2AH"
-      ],
-      [
-        "Formato",
-        "Programador portátil con teclado"
-      ],
-      [
-        "Modelos de referencia",
-        "SITRANS LR200, LR250, LR260, LR400, LR460, LR560, Probe LR y Probe LU; verificar compatibilidad"
-      ],
-      [
-        "Peso neto",
-        "0,168 kg, según catálogo Siemens"
-      ],
-      [
-        "Protección para zonas clasificadas",
-        "Versión intrínsecamente segura; aprobaciones CSA/FM/ATEX según identificación y certificado"
-      ],
-      [
-        "Alimentación y ambiente",
-        "Verificar en las instrucciones de servicio del programador"
-      ]
-    ],
-    "selectionNote": "Antes de seleccionar el programador, indicá el modelo y la versión del transmisor. Consultá la documentación y las condiciones de uso correspondientes al equipo.",
-    "documents": [],
-    "source": "https://solution.com.ar/producto/programador-siemens/",
-    "description": [
-      "Programador portátil Siemens para configurar y poner en marcha instrumentos de nivel SITRANS. Su formato permite realizar ajustes directamente en campo.",
-      "La referencia 7ML5830-2AH corresponde a una versión intrínsecamente segura. La compatibilidad y las condiciones de uso se verifican con el manual del transmisor y la documentación de aprobación aplicable."
-    ],
-    "applications": [
-      "Configuración de parámetros en instrumentos de nivel compatibles.",
-      "Puesta en marcha en tanques, silos y reactores.",
-      "Procesos químicos, petroquímicos, farmacéuticos y alimenticios."
-    ],
-    "gallery": [
-      {
-        "image": "programador-vista-2",
-        "alt": "Vista posterior del programador portátil Siemens",
-        "caption": "Vista posterior e identificación"
-      }
-    ],
-    "measurement": {
-      "id": "configuracion-instrumentos",
-      "name": "Configuración de instrumentos",
-      "principle": "Un programador permite acceder a los parámetros del instrumento mediante la interfaz prevista por el fabricante. Su función es configurar el equipo; no realiza por sí mismo la medición del proceso.",
-      "selection": "Marca, modelo, versión del instrumento e interfaz de comunicación. La compatibilidad debe comprobarse para cada equipo.",
-      "diagram": "configuration"
-    },
-    "brandId": "siemens",
-    "active": false
+    "brandId": "isolution",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "transmisor-presion-smart",
@@ -522,7 +455,9 @@
       "selection": "Tipo y rango de presión, sobrepresión, temperatura, compatibilidad química, conexión y señal de salida.",
       "diagram": "pressure"
     },
-    "brandId": "isolution"
+    "brandId": "isolution",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "transmisor-presion-smart-alta-temperatura",
@@ -595,12 +530,12 @@
     ],
     "gallery": [
       {
-        "image": "presion-alta-vista-2",
+        "image": "panel-b48d89df6fa23e9d70e9",
         "alt": "Transmisor de presión Smart para alta temperatura, vista lateral",
         "caption": "Vista lateral de la conexión"
       },
       {
-        "image": "presion-alta-vista-3",
+        "image": "panel-f5fae8695db44163185d",
         "alt": "Transmisor de presión Smart para alta temperatura, vista del cuerpo",
         "caption": "Cuerpo y disipador"
       }
@@ -612,7 +547,9 @@
       "selection": "Tipo y rango de presión, sobrepresión, temperatura, compatibilidad química, conexión y señal de salida.",
       "diagram": "pressure"
     },
-    "brandId": "isolution"
+    "brandId": "isolution",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "caudalimetros-electromagneticos",
@@ -674,7 +611,9 @@
       "selection": "Conductividad, diámetro, revestimiento, electrodos, puesta a tierra y condiciones de llenado de la tubería. No corresponde a gases o vapor.",
       "diagram": "magnetic"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "caudalimetros-vortex",
@@ -736,7 +675,9 @@
       "selection": "Medio, rango de caudal, presión, temperatura, tramos de instalación y necesidad de compensación para calcular caudal másico.",
       "diagram": "vortex"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "caudalimetros-ultrasonicos",
@@ -798,7 +739,9 @@
       "selection": "Diámetro, material, espesor y revestimiento de la tubería, fluido, presencia de burbujas o sólidos y montaje.",
       "diagram": "ultrasonic"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "caudalimetros-dispersion-termica",
@@ -860,7 +803,9 @@
       "selection": "Composición y limpieza del gas, humedad, rango, presión, temperatura y condiciones de montaje.",
       "diagram": "thermal"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "caudalimetros-turbina",
@@ -922,7 +867,9 @@
       "selection": "Fluido, viscosidad, limpieza, rango, temperatura, presión y pérdida de carga.",
       "diagram": "turbine"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "caudalimetros-area-variable",
@@ -984,7 +931,9 @@
       "selection": "Fluido, densidad, viscosidad, rango, presión, temperatura y orientación de montaje especificada.",
       "diagram": "variable-area"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "transmisores-nivel-ultrasonicos",
@@ -1046,7 +995,9 @@
       "selection": "Rango, distancia de bloqueo, temperatura, vapores, espuma, agitación y geometría del recipiente.",
       "diagram": "ultrasonic"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "radares-nivel-onda-guiada",
@@ -1108,7 +1059,9 @@
       "selection": "Producto, constante dieléctrica, longitud y tipo de sonda, adherencias, conexión y condiciones de proceso.",
       "diagram": "guided"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "detectores-nivel-solidos-liquidos",
@@ -1179,7 +1132,9 @@
       "selection": "Producto, densidad o propiedades eléctricas, adherencias, longitud de inserción, temperatura y señal requerida.",
       "diagram": "fork"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "analizadores-liquidos",
@@ -1241,7 +1196,9 @@
       "selection": "Variable, rango, composición, condiciones de muestra, limpieza y mantenimiento. Indicá qué parámetro necesitás analizar.",
       "diagram": "analysis"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "analizadores-cloro-libre",
@@ -1303,7 +1260,9 @@
       "selection": "Rango de cloro, calidad de la muestra, caudal y presión de muestreo, disponibilidad de reactivos, limpieza y mantenimiento.",
       "diagram": "analysis"
     },
-    "brandId": ""
+    "brandId": "",
+    "active": true,
+    "formatting": {}
   },
   {
     "slug": "endress-promag-w10",
@@ -1361,9 +1320,13 @@
         "id": "fabricante",
         "file": "endress-promag-w10-informacion-tecnica.pdf",
         "title": "Promag W 10 · Información técnica",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-coriolis-serie-u",
@@ -1416,7 +1379,10 @@
       "diagram": "coriolis"
     },
     "source": "https://sino-inst.com/u-series-coriolis-flow-meter/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lsv",
@@ -1474,9 +1440,13 @@
         "id": "fabricante",
         "file": "trumen-lsv-ficha-fabricante.pdf",
         "title": "Trumen LSV · Especificación técnica",
-        "type": "Ficha del fabricante"
+        "type": "Ficha del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-sitrans-probe-lu240",
@@ -1534,9 +1504,13 @@
         "id": "fabricante",
         "file": "siemens-lu240-informacion-tecnica.pdf",
         "title": "SITRANS Probe LU240 · Información técnica",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "yokogawa-ejx530a",
@@ -1593,9 +1567,13 @@
         "id": "fabricante",
         "file": "yokogawa-ejx510a-ejx530a-especificaciones.pdf",
         "title": "EJX510A / EJX530A · Especificaciones",
-        "type": "Especificación del fabricante"
+        "type": "Especificación del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-liquiline-cm442",
@@ -1653,9 +1631,13 @@
         "id": "fabricante",
         "file": "endress-liquiline-cm44x-informacion-tecnica.pdf",
         "title": "Liquiline CM442 / CM444 / CM448 · Información técnica",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-simatic-s7-1200-g2",
@@ -1708,7 +1690,10 @@
       "diagram": "plc"
     },
     "source": "https://www.siemens.com/en-us/products/simatic/s7-1200-g2/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "schneider-modicon-m221",
@@ -1765,9 +1750,13 @@
         "id": "fabricante",
         "file": "schneider-m221-manual-hardware.pdf",
         "title": "Modicon M221 · Manual de hardware",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "schneider-harmony-st6",
@@ -1824,9 +1813,13 @@
         "id": "fabricante",
         "file": "schneider-harmony-st6-manual.pdf",
         "title": "Harmony ST6 · Manual de usuario",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lsvr",
@@ -1880,15 +1873,20 @@
         "id": "fabricante",
         "file": "trumen-lsvr-fabricante.pdf",
         "title": "LSVR · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-lsvr-manual.pdf",
         "title": "LSVR · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lfv",
@@ -1942,15 +1940,20 @@
         "id": "fabricante",
         "file": "trumen-lfv-fabricante.pdf",
         "title": "LFV · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-lfv-manual.pdf",
         "title": "LFV · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lfv-11",
@@ -2004,15 +2007,20 @@
         "id": "fabricante",
         "file": "trumen-lfv-11-fabricante.pdf",
         "title": "LFV-11 · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-lfv-11-manual.pdf",
         "title": "LFV-11 · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lfv-12",
@@ -2066,15 +2074,20 @@
         "id": "fabricante",
         "file": "trumen-lfv-12-fabricante.pdf",
         "title": "LFV-12 · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-lfv-12-manual.pdf",
         "title": "LFV-12 · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lsy",
@@ -2128,15 +2141,20 @@
         "id": "fabricante",
         "file": "trumen-lsy-fabricante.pdf",
         "title": "LSY · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-lsy-manual.pdf",
         "title": "LSY · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lmc",
@@ -2190,15 +2208,20 @@
         "id": "fabricante",
         "file": "trumen-lmc-fabricante.pdf",
         "title": "LMC · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-lmc-manual.pdf",
         "title": "LMC · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lws",
@@ -2252,15 +2275,20 @@
         "id": "fabricante",
         "file": "trumen-lws-fabricante.pdf",
         "title": "LWS · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-lws-manual.pdf",
         "title": "LWS · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lsr",
@@ -2314,9 +2342,13 @@
         "id": "fabricante",
         "file": "trumen-lsr-fabricante.pdf",
         "title": "LSR · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lmf-tm",
@@ -2370,9 +2402,13 @@
         "id": "fabricante",
         "file": "trumen-lmf-tm-fabricante.pdf",
         "title": "LMF-TM · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lmfs",
@@ -2426,9 +2462,13 @@
         "id": "fabricante",
         "file": "trumen-lmfs-fabricante.pdf",
         "title": "LMFS · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-lmc-14",
@@ -2482,15 +2522,20 @@
         "id": "agua",
         "file": "trumen-lmc-14-agua.pdf",
         "title": "LMC-14-W · Datos técnicos para agua",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "aceite",
         "file": "trumen-lmc-14-aceite.pdf",
         "title": "LMC-14-O · Datos técnicos para aceite",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tlc",
@@ -2544,15 +2589,20 @@
         "id": "fabricante",
         "file": "trumen-tlc-fabricante.pdf",
         "title": "TLC · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-tlc-manual.pdf",
         "title": "TLC · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tlh",
@@ -2606,15 +2656,20 @@
         "id": "fabricante",
         "file": "trumen-tlh-fabricante.pdf",
         "title": "TLH · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-tlh-manual.pdf",
         "title": "TLH · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tlr",
@@ -2668,15 +2723,20 @@
         "id": "fabricante",
         "file": "trumen-tlr-fabricante.pdf",
         "title": "TLR · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-tlr-manual.pdf",
         "title": "TLR · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tlu",
@@ -2730,15 +2790,20 @@
         "id": "fabricante",
         "file": "trumen-tlu-fabricante.pdf",
         "title": "TLU · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-tlu-manual.pdf",
         "title": "TLU · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tlcf",
@@ -2792,15 +2857,20 @@
         "id": "fabricante",
         "file": "trumen-tlcf-fabricante.pdf",
         "title": "TLCF · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "trumen-tlcf-manual.pdf",
         "title": "TLCF · Manual",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tlr31-tlrg",
@@ -2854,9 +2924,13 @@
         "id": "fabricante",
         "file": "trumen-tlr31-tlrg-fabricante.pdf",
         "title": "TLR31 / TLRG · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tfp40c",
@@ -2910,9 +2984,13 @@
         "id": "fabricante",
         "file": "trumen-tfp40c-fabricante.pdf",
         "title": "TFP40C · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tfp40s",
@@ -2966,9 +3044,13 @@
         "id": "fabricante",
         "file": "trumen-tfp40s-fabricante.pdf",
         "title": "TFP40S · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tfp310",
@@ -3022,9 +3104,13 @@
         "id": "fabricante",
         "file": "trumen-tfp310-fabricante.pdf",
         "title": "TFP310 · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tfps70",
@@ -3078,9 +3164,13 @@
         "id": "fabricante",
         "file": "trumen-tfps70-fabricante.pdf",
         "title": "TFPS 70 · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tfdp70",
@@ -3134,9 +3224,13 @@
         "id": "fabricante",
         "file": "trumen-tfdp70-fabricante.pdf",
         "title": "TFDP 70 · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tfp40t",
@@ -3190,9 +3284,13 @@
         "id": "fabricante",
         "file": "trumen-tfp40t-fabricante.pdf",
         "title": "TFP40T · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "trumen-tfp300",
@@ -3246,9 +3344,13 @@
         "id": "fabricante",
         "file": "trumen-tfp300-fabricante.pdf",
         "title": "TFP300 · Datos técnicos",
-        "type": "Información técnica del fabricante"
+        "type": "Información técnica del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-electromagneticos",
@@ -3297,7 +3399,10 @@
       "diagram": "magnetic"
     },
     "source": "https://sino-inst.com/magnetic-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-turbina",
@@ -3346,7 +3451,10 @@
       "diagram": "turbine"
     },
     "source": "https://sino-inst.com/turbine-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-rueda-paletas",
@@ -3395,7 +3503,10 @@
       "diagram": "turbine"
     },
     "source": "https://sino-inst.com/paddle-wheel-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-vortex",
@@ -3444,7 +3555,10 @@
       "diagram": "vortex"
     },
     "source": "https://sino-inst.com/vortex-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-ultrasonico-clamp-on",
@@ -3493,7 +3607,10 @@
       "diagram": "ultrasonic"
     },
     "source": "https://sino-inst.com/ultrasonic-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-ultrasonico-portatil",
@@ -3542,7 +3659,10 @@
       "diagram": "ultrasonic"
     },
     "source": "https://sino-inst.com/ultrasonic-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-ultrasonico-doppler",
@@ -3591,7 +3711,10 @@
       "diagram": "ultrasonic"
     },
     "source": "https://sino-inst.com/ultrasonic-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-termicos",
@@ -3640,7 +3763,10 @@
       "diagram": "thermal"
     },
     "source": "https://sino-inst.com/thermal-gas-mass-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-desplazamiento-positivo",
@@ -3689,7 +3815,10 @@
       "diagram": "positive-displacement"
     },
     "source": "https://sino-inst.com/positive-displacement-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-presion-diferencial-caudal",
@@ -3738,7 +3867,10 @@
       "diagram": "differential"
     },
     "source": "https://sino-inst.com/differential-pressure-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-multifasico",
@@ -3787,7 +3919,10 @@
       "diagram": "generic"
     },
     "source": "https://sino-inst.com/multiphase-flow-meter-for-oil-and-gas-2/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-canal-abierto",
@@ -3836,7 +3971,10 @@
       "diagram": "open-channel"
     },
     "source": "https://sino-inst.com/open-channel-flow-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-switches-caudal",
@@ -3885,7 +4023,10 @@
       "diagram": "thermal"
     },
     "source": "https://sino-inst.com/industrial-flow-switches/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-radar-80-ghz",
@@ -3934,7 +4075,10 @@
       "diagram": "radar"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-radar-26-ghz",
@@ -3983,7 +4127,10 @@
       "diagram": "radar"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-radar-guiado",
@@ -4032,7 +4179,10 @@
       "diagram": "guided"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-radar-agua",
@@ -4081,7 +4231,10 @@
       "diagram": "radar"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-radar-3d-silos",
@@ -4130,7 +4283,10 @@
       "diagram": "radar"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-nivel-ultrasonico",
@@ -4179,7 +4335,10 @@
       "diagram": "ultrasonic-level"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-nivel-hidrostatico",
@@ -4228,7 +4387,10 @@
       "diagram": "hydrostatic"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-nivel-magnetostrictivo",
@@ -4277,7 +4439,10 @@
       "diagram": "float"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-nivel-flotador",
@@ -4326,7 +4491,10 @@
       "diagram": "float"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-nivel-capacitivo",
@@ -4375,7 +4543,10 @@
       "diagram": "capacitive"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-switches-horquilla",
@@ -4424,7 +4595,10 @@
       "diagram": "fork"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-switches-paleta",
@@ -4473,7 +4647,10 @@
       "diagram": "rotary-level"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-switches-admitancia",
@@ -4522,7 +4699,10 @@
       "diagram": "capacitive"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-switches-capacitivos",
@@ -4571,7 +4751,10 @@
       "diagram": "capacitive"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-switches-conductivos",
@@ -4620,7 +4803,10 @@
       "diagram": "conductive"
     },
     "source": "https://sino-inst.com/industrial-level-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-presion-industrial",
@@ -4669,7 +4855,10 @@
       "diagram": "pressure"
     },
     "source": "https://sino-inst.com/pressure-sensors/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-presion-diferencial",
@@ -4718,7 +4907,10 @@
       "diagram": "differential"
     },
     "source": "https://sino-inst.com/pressure-sensors/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-presion-absoluta",
@@ -4767,7 +4959,10 @@
       "diagram": "pressure"
     },
     "source": "https://sino-inst.com/pressure-sensors/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-termocuplas",
@@ -4816,7 +5011,10 @@
       "diagram": "temperature"
     },
     "source": "https://sino-inst.com/industrial-temperature-sensors-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-rtd",
@@ -4865,7 +5063,10 @@
       "diagram": "temperature"
     },
     "source": "https://sino-inst.com/industrial-temperature-sensors-transmitters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-densidad",
@@ -4914,7 +5115,10 @@
       "diagram": "density"
     },
     "source": "https://sino-inst.com/industrial-densitometers/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-concentracion",
@@ -4963,7 +5167,10 @@
       "diagram": "analysis"
     },
     "source": "https://sino-inst.com/industrial-densitometers/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-viscosidad",
@@ -5012,7 +5219,10 @@
       "diagram": "density"
     },
     "source": "https://sino-inst.com/industrial-densitometers/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-torque-dinamico",
@@ -5061,7 +5271,10 @@
       "diagram": "torque"
     },
     "source": "https://sino-inst.com/torque-sensors-torque-transducers/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-torque-reaccion",
@@ -5110,7 +5323,10 @@
       "diagram": "torque"
     },
     "source": "https://sino-inst.com/torque-sensors-torque-transducers/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-promass-f300",
@@ -5164,9 +5380,13 @@
         "id": "fabricante",
         "file": "endress-promass-f300-fabricante.pdf",
         "title": "Proline Promass F 300 · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-prowirl-f200",
@@ -5220,9 +5440,13 @@
         "id": "fabricante",
         "file": "endress-prowirl-f200-fabricante.pdf",
         "title": "Proline Prowirl F 200 · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-t-mass-i300",
@@ -5276,9 +5500,13 @@
         "id": "fabricante",
         "file": "endress-t-mass-i300-fabricante.pdf",
         "title": "Proline t-mass I 300 · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-prosonic-p500",
@@ -5332,9 +5560,13 @@
         "id": "fabricante",
         "file": "endress-prosonic-p500-fabricante.pdf",
         "title": "Proline Prosonic Flow P 500 · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-micropilot-fmr60b",
@@ -5388,9 +5620,13 @@
         "id": "fabricante",
         "file": "endress-micropilot-fmr60b-fabricante.pdf",
         "title": "Micropilot FMR60B · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-levelflex-fmp51",
@@ -5444,9 +5680,13 @@
         "id": "fabricante",
         "file": "endress-levelflex-fmp51-fabricante.pdf",
         "title": "Levelflex FMP51 · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-cerabar-pmp51b",
@@ -5500,9 +5740,13 @@
         "id": "fabricante",
         "file": "endress-cerabar-pmp51b-fabricante.pdf",
         "title": "Cerabar PMP51B · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-deltabar-pmd75b",
@@ -5556,9 +5800,13 @@
         "id": "fabricante",
         "file": "endress-deltabar-pmd75b-fabricante.pdf",
         "title": "Deltabar PMD75B · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-memosens-cps11e",
@@ -5612,9 +5860,13 @@
         "id": "fabricante",
         "file": "endress-memosens-cps11e-fabricante.pdf",
         "title": "Memosens CPS11E · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-memosens-cls82e",
@@ -5668,9 +5920,13 @@
         "id": "fabricante",
         "file": "endress-memosens-cls82e-fabricante.pdf",
         "title": "Memosens CLS82E · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-oxymax-cos61d",
@@ -5724,9 +5980,13 @@
         "id": "fabricante",
         "file": "endress-oxymax-cos61d-fabricante.pdf",
         "title": "Oxymax COS61D · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-turbimax-cus52d",
@@ -5780,9 +6040,13 @@
         "id": "fabricante",
         "file": "endress-turbimax-cus52d-fabricante.pdf",
         "title": "Turbimax CUS52D · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "endress-memosens-ccs51e",
@@ -5836,9 +6100,13 @@
         "id": "fabricante",
         "file": "endress-memosens-ccs51e-fabricante.pdf",
         "title": "Memosens CCS51E · Documento técnico",
-        "type": "Documento técnico del fabricante"
+        "type": "Documento técnico del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-sitrans-fm",
@@ -5892,9 +6160,13 @@
         "id": "fabricante",
         "file": "siemens-sitrans-fm-fabricante.pdf",
         "title": "SITRANS FM · Información de la línea",
-        "type": "Información del fabricante"
+        "type": "Información del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-sitrans-fc",
@@ -5948,9 +6220,13 @@
         "id": "fabricante",
         "file": "siemens-sitrans-fc-fabricante.pdf",
         "title": "SITRANS FC · Información de la línea",
-        "type": "Información del fabricante"
+        "type": "Información del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-sitrans-fs230",
@@ -6004,9 +6280,13 @@
         "id": "fabricante",
         "file": "siemens-sitrans-fs230-fabricante.pdf",
         "title": "SITRANS FS230 · Información de la línea",
-        "type": "Información del fabricante"
+        "type": "Información del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-sitrans-fx330",
@@ -6060,9 +6340,13 @@
         "id": "fabricante",
         "file": "siemens-sitrans-fx330-fabricante.pdf",
         "title": "SITRANS FX330 · Información de la línea",
-        "type": "Información del fabricante"
+        "type": "Información del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-unified-basic",
@@ -6111,7 +6395,10 @@
       "diagram": "hmi"
     },
     "source": "https://www.siemens.com/en-us/products/simatic-hmi/wincc-unified-hardware/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-unified-comfort",
@@ -6160,7 +6447,10 @@
       "diagram": "hmi"
     },
     "source": "https://www.siemens.com/en-us/products/simatic-hmi/wincc-unified-hardware/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-simatic-s7-1500",
@@ -6209,7 +6499,10 @@
       "diagram": "plc"
     },
     "source": "https://www.siemens.com/en-us/products/simatic/controller-configurator/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-sitrans-p320-p420",
@@ -6263,15 +6556,20 @@
         "id": "fabricante",
         "file": "siemens-sitrans-p320-p420-fabricante.pdf",
         "title": "SITRANS P320 / P420 · Información de la línea",
-        "type": "Información del fabricante"
+        "type": "Información del fabricante",
+        "formatting": {}
       },
       {
         "id": "manual",
         "file": "siemens-sitrans-p320-p420-manual.pdf",
         "title": "SITRANS P320/P420 · Manual HART",
-        "type": "Manual del fabricante"
+        "type": "Manual del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-sitrans-lr500",
@@ -6325,15 +6623,20 @@
         "id": "fabricante",
         "file": "siemens-sitrans-lr500-fabricante.pdf",
         "title": "SITRANS LR500 · Caso de aplicación del fabricante",
-        "type": "Caso de aplicación del fabricante"
+        "type": "Caso de aplicación del fabricante",
+        "formatting": {}
       },
       {
         "id": "brochure",
         "file": "siemens-sitrans-lr500-brochure.pdf",
         "title": "SITRANS LR500 · Presentación de la familia",
-        "type": "Información del fabricante"
+        "type": "Información del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "yokogawa-admag-axg",
@@ -6382,7 +6685,10 @@
       "diagram": "magnetic"
     },
     "source": "https://www.yokogawa.com/solutions/products-and-services/measurement/field-instruments-products/flow-meters/magnetic-flowmeters/admag-axg-admagti-magnetic-flowmeters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "yokogawa-rotamass",
@@ -6431,7 +6737,10 @@
       "diagram": "coriolis"
     },
     "source": "https://www.yokogawa.com/solutions/products-and-services/measurement/field-instruments-products/flow-meters/coriolis-flow-meters/rotamass-total-insight-coriolis-mass-flow-and-density-meters/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "yokogawa-vy",
@@ -6480,7 +6789,10 @@
       "diagram": "vortex"
     },
     "source": "https://www.yokogawa.com/solutions/products-and-services/measurement/field-instruments-products/flow-meters/vortex-flow-meters/vortex-flowmeters-vy-series/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "yokogawa-flxa402",
@@ -6529,7 +6841,10 @@
       "diagram": "analysis"
     },
     "source": "https://www.yokogawa.com/nl/solutions/products-and-services/measurement/analyzers/liquid-analyzers/ph-analyzers/multi-channel-4-wire-analyzer-flxa402/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "yokogawa-flxa402t",
@@ -6578,7 +6893,10 @@
       "diagram": "analysis"
     },
     "source": "https://www.yokogawa.com/ph/solutions/products-and-services/measurement/analyzers/liquid-analyzers/turbidity-analyzers/liquid-analyzer-turbidity-chlorine-flxa402t/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "schneider-m241",
@@ -6632,9 +6950,13 @@
         "id": "fabricante",
         "file": "schneider-m241-fabricante.pdf",
         "title": "Modicon M241 · Catálogo de la línea",
-        "type": "Catálogo del fabricante"
+        "type": "Catálogo del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "schneider-m251",
@@ -6688,9 +7010,13 @@
         "id": "fabricante",
         "file": "schneider-m251-fabricante.pdf",
         "title": "Modicon M251 · Catálogo de la línea",
-        "type": "Catálogo del fabricante"
+        "type": "Catálogo del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "schneider-m262",
@@ -6744,9 +7070,13 @@
         "id": "fabricante",
         "file": "schneider-m262-fabricante.pdf",
         "title": "Modicon M262 · Catálogo de la línea",
-        "type": "Catálogo del fabricante"
+        "type": "Catálogo del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "schneider-harmony-gtu",
@@ -6800,9 +7130,13 @@
         "id": "fabricante",
         "file": "schneider-harmony-gtu-fabricante.pdf",
         "title": "Harmony GTU · Catálogo de la línea",
-        "type": "Catálogo del fabricante"
+        "type": "Catálogo del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "siemens-sitrans-lr100",
@@ -6856,9 +7190,13 @@
         "id": "fabricante",
         "file": "siemens-sitrans-lr100-fabricante.pdf",
         "title": "SITRANS LR100 · Información de la línea",
-        "type": "Información del fabricante"
+        "type": "Información del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-mfc",
@@ -6907,7 +7245,10 @@
       "diagram": "control-loop"
     },
     "source": "https://sino-inst.com/mass-flow-controllers-mfm-mfc/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "sino-inst-caudal-solidos",
@@ -6956,7 +7297,10 @@
       "diagram": "generic"
     },
     "source": "https://sino-inst.com/solid-flow-meter-powder-mass-flow-measurement/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "yokogawa-ejx110a",
@@ -7005,7 +7349,10 @@
       "diagram": "differential"
     },
     "source": "https://www.yokogawa.com/us/solutions/products-and-services/measurement/field-instruments-products/pressure-transmitters/differential-pressure/ejx110a/",
-    "documents": []
+    "documents": [],
+    "active": true,
+    "formatting": {},
+    "gallery": []
   },
   {
     "slug": "yokogawa-ejx510a",
@@ -7059,8 +7406,93 @@
         "id": "fabricante",
         "file": "yokogawa-ejx510a-fabricante.pdf",
         "title": "EJX510A · Información de la línea",
-        "type": "Información del fabricante"
+        "type": "Información del fabricante",
+        "formatting": {}
       }
-    ]
+    ],
+    "active": true,
+    "formatting": {},
+    "gallery": []
+  },
+  {
+    "slug": "instrumento-qa-fff78eec",
+    "active": true,
+    "formatting": {},
+    "name": "Instrumento QA fff78eec",
+    "family": "Presión",
+    "brand": "i-Solution",
+    "series": "Configuración QA",
+    "model": "SM315TGP4SF22AM7M4Fa",
+    "summary": "Transmisor inteligente para medición de presión en procesos industriales. La configuración presentada ofrece salida de 4–20 mA con comunicación HART.",
+    "description": [
+      "Transmisor inteligente de presión para el monitoreo de procesos industriales. La configuración SM315TGP4SF22AM7M4Fa ofrece un rango de −1 a 10 bar y señal de 4–20 mA con comunicación HART.",
+      "La alimentación de 24 VDC y la conexión roscada G 1/2 permiten evaluar su integración en líneas de proceso y sistemas de control SCADA o PLC."
+    ],
+    "features": [
+      "Salida 4–20 mA",
+      "Comunicación HART",
+      "Alimentación 24 VDC"
+    ],
+    "applications": [
+      "Monitoreo y control de presión en plantas industriales.",
+      "Integración con PLC o SCADA mediante una interfaz HART compatible."
+    ],
+    "parameters": [
+      [
+        "Variable",
+        "Presión"
+      ],
+      [
+        "Modelo",
+        "SM315TGP4SF22AM7M4Fa"
+      ],
+      [
+        "Rango de la configuración",
+        "−1 a 10 bar"
+      ],
+      [
+        "Precisión publicada",
+        "0,2 %"
+      ],
+      [
+        "Salida",
+        "4–20 mA con HART"
+      ],
+      [
+        "Alimentación",
+        "24 VDC"
+      ],
+      [
+        "Conexión al proceso",
+        "G 1/2"
+      ],
+      [
+        "Presión estática máxima",
+        "15 bar"
+      ]
+    ],
+    "selectionNote": "El rango y la conexión indicados corresponden a la configuración presentada. Consultanos para verificar el equipo adecuado y solicitar su documentación.",
+    "searchTerms": [],
+    "imageAlt": "Transmisor de presión Smart i-Solution",
+    "measurement": {
+      "id": "presion",
+      "name": "Medición de presión",
+      "principle": "La presión actúa sobre un elemento sensible y el transmisor convierte su respuesta en una señal eléctrica. La selección distingue presión relativa, absoluta o diferencial.",
+      "selection": "Tipo y rango de presión, sobrepresión, temperatura, compatibilidad química, conexión y señal de salida.",
+      "diagram": "pressure"
+    },
+    "brandId": "isolution",
+    "image": "panel-f20e9d652a90d154c848",
+    "gallery": [],
+    "documents": [
+      {
+        "id": "documento-1",
+        "title": "Manual QA verificado",
+        "type": "Ficha técnica",
+        "file": "manual-qa-9e024c.pdf",
+        "formatting": {}
+      }
+    ],
+    "videos": []
   }
 ]
