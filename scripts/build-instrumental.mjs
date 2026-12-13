@@ -137,9 +137,12 @@ export async function buildInstrumental(input = {}) {
   if(existsSync(metadataFile)&&existsSync(catalogueFile)){
     const metadata=JSON.parse(await readFile(metadataFile,'utf8'));
     const fingerprint=createHash('sha256');
-    for(const name of ['site','productos','institucional','imagenes']) fingerprint.update(await readFile(join(projectRoot,'content/instrumental-solution',`${name}.json`)));
+    for(const name of ['site','productos','institucional','imagenes','textos']) fingerprint.update(await readFile(join(projectRoot,'content/instrumental-solution',`${name}.json`)));
     for(const p of products) fingerprint.update(await readFile(join(app,'assets/source',registry[p.image])));
-    for(const service of institution.services)fingerprint.update(await readFile(join(app,'assets/source',copy.images['servicio-'+service.id]??registry[service.image])));
+    for(const service of institution.services){
+      const key=copy.services?.[service.id]?.image??service.image;
+      fingerprint.update(await readFile(join(app,'assets/source',copy.images[key]??registry[key])));
+    }
     const pdf=await readFile(catalogueFile);
     if(fingerprint.digest('hex')===metadata.contentSha256&&createHash('sha256').update(pdf).digest('hex')===metadata.pdfSha256){
       await cp(catalogueFile,join(assets,'documentos/catalogo-isolution.pdf'));

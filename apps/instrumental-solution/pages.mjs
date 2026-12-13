@@ -13,6 +13,12 @@ function home(ctx) {
 
 export const pages = (input,copy={}) => {
  const products=publishedProducts(input);
+ const retired=new Map(input.filter(p=>p.active===false).map(p=>[p.slug,p]));
+ for(const p of copy.retiredProducts||[]){
+   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug)||!p.name)throw new Error('Referencia retirada inválida.');
+   retired.set(p.slug,p);
+ }
+ for(const p of products)retired.delete(p.slug);
  const collectionPages=[...categoriesWithProducts(products).flatMap(category=>Array.from({length:Math.ceil(products.filter(p=>p.family===category.family).length/PAGE_SIZE)},(_,i)=>({slug:categoryPath(category)+(i?`pagina/${i+1}/`:''),nav:'productos',collection:true,title:`${category.name}${i?` · Página ${i+1}`:''} | i-Solution`,description:`${category.description} Conocé las marcas, aplicaciones y documentos de sus instrumentos.${i?` Página ${i+1}.`:''}`,render:ctx=>collection(ctx,category,i+1)}))),...Array.from({length:Math.max(1,Math.ceil(products.length/PAGE_SIZE))},(_,i)=>({slug:searchPath+(i?`pagina/${i+1}/`:''),nav:'productos',collection:true,title:`Buscar instrumentos${i?` · Página ${i+1}`:''} | i-Solution`,description:`Encontrá instrumentos por nombre, marca o tecnología en el catálogo i-Solution.${i?` Página ${i+1}.`:''}`,render:ctx=>collection(ctx,null,i+1)}))];
  return [
   {slug:'',nav:'inicio',title:'Instrumentación industrial y control de procesos | i-Solution',description:'Equipos de caudal, nivel y presión, documentación técnica y servicios de instrumentación y automatización industrial. i-Solution, Rosario.',render:home},
@@ -24,7 +30,7 @@ export const pages = (input,copy={}) => {
   {slug:'equipo/',nav:'empresa',title:'Nuestro equipo · Gerencia, ventas y servicio técnico | i-Solution',description:'Conocé al equipo de i-Solution: gerencia, ventas y servicio técnico para la instrumentación y automatización de procesos industriales.',render:team},
   {slug:'contacto/',nav:'contacto',title:'Contacto y asesoramiento en instrumentación | i-Solution',description:'Contactá a i-Solution por instrumentos, documentación y asistencia técnica. Correos, WhatsApp y ubicación en Castellanos 317, Rosario, Santa Fe.',render:contact},
   ...collectionPages,
-  ...input.filter(p=>p.active===false).map(p=>({slug:productPath(p),nav:'productos',redirectTo:'productos/',title:`Catálogo actualizado · ${p.name} | i-Solution`,description:'Encontrá los instrumentos actuales y consultá por una alternativa para tu aplicación.',render:retiredCatalogue})),
+  ...[...retired.values()].map(p=>({slug:productPath(p),nav:'productos',redirectTo:'productos/',title:`Catálogo actualizado · ${p.name} (${p.slug}) | i-Solution`,description:`Consultá alternativas a ${p.name} en el catálogo actualizado de i-Solution (${p.slug}).`,render:retiredCatalogue})),
   ...products.map(p=>({slug:productPath(p),product:true,nav:'productos',title:`${p.name} · ${p.series} | i-Solution`,description:`${p.summary} Características y consulta por el instrumento.`,render:ctx=>product(ctx,p)})),
 ].map(page=>({...page,...copy.meta?.[page.slug]}));
 };
