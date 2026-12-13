@@ -14,6 +14,8 @@ function home(ctx) {
 export const pages = (input,copy={}) => {
  const products=publishedProducts(input);
  const retired=new Map(input.filter(p=>p.active===false).map(p=>[p.slug,p]));
+ // Older editorial exports already omitted this public URL.
+ if(!retired.has('programador-siemens'))retired.set('programador-siemens',{slug:'programador-siemens',name:'Programador Siemens'});
  for(const p of copy.retiredProducts||[]){
    if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug)||!p.name)throw new Error('Referencia retirada inválida.');
    retired.set(p.slug,p);
