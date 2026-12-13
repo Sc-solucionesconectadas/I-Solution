@@ -1,5 +1,9 @@
 # Bitácora
 
+## 2026-12-13 · Etapa 2 del panel
+
+La ficha pública y el catálogo toman el mismo texto e imagen aprobados para cada servicio. Se incluyó textos.json en la huella que valida el catálogo. Se verificaron el índice y los enlaces internos con 123 instrumentos, cinco servicios en 70 páginas y sendas pruebas de seis y diez servicios en 71 páginas. El mapa de URL retiradas se conserva fuera del inventario visible, incluido el programador Siemens.
+
 ## 2026-11-18 — Índice interactivo del catálogo
 
 Publicación verificada2639e7b/Workers Builds5a16b140 success; PDF remoto200/MIME/hash idéntico y70 páginas. Resultado de nota27 sincronizado mediante commit documental posterior.

@@ -105,7 +105,13 @@ test('i-Solution construye páginas y documentos sin borrar el sitio hermano',as
   const services=await readFile(join(outDir,'instrumental-solution/servicios/index.html'),'utf8');
   assert.match(services,/service-grid--complete/);
   assert.match(services,/Consultar al servicio técnico/);
-  for(const id of ['laboratorio','planta','calibracion','automatizacion','analiticos'])assert.match(services,new RegExp(`servicio-${id}-`));
+  const sourceServices=JSON.parse(await readFile(join(root,'content/instrumental-solution/institucional.json'),'utf8')).services;
+  const approved=JSON.parse(await readFile(join(root,'content/instrumental-solution/textos.json'),'utf8')).services;
+  for(const original of sourceServices){
+    const service={...original,...approved?.[original.id]};
+    assert.ok(services.includes('id="'+service.id+'"'));
+    assert.ok(services.includes('/'+service.image+'-'),service.id);
+  }
   assert.doesNotMatch(services,/closing-section/);
   for(const slug of ['quienes-somos/','equipo/','productos/',...data.map(p=>`productos/${p.slug}/`)]){
     const html=await readFile(join(outDir,'instrumental-solution',slug,'index.html'),'utf8');

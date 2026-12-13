@@ -45,6 +45,14 @@ site = json.loads((CONTENT / 'site.json').read_text(encoding='utf-8'))
 institution = json.loads((CONTENT / 'institucional.json').read_text(encoding='utf-8'))
 images = json.loads((CONTENT / 'imagenes.json').read_text(encoding='utf-8'))
 copy = json.loads((CONTENT / 'textos.json').read_text(encoding='utf-8'))
+services = [{**original, **copy.get('services', {}).get(original['id'], {})}
+            for original in institution['services']]
+
+
+def service_image(service):
+    key = service['image']
+    return SOURCE / (copy.get('images', {}).get(key) or images[key])
+
 W, H = A4
 M = 43
 INK, BLUE, NAVY = [HexColor(x) for x in ['#0c1f36', '#245e9a', '#102b47']]
@@ -131,12 +139,14 @@ c.setAuthor('i-Solution')
 c.setSubject('Catálogo de instrumentos y servicios técnicos')
 
 
-def text(value, x, top, width, size=10.4, color=MUTED, bold=False, leading=None, markup=False):
+def text(value, x, top, width, size=10.4, color=MUTED, bold=False, leading=None, markup=False, measure=False):
     value = (str(value) if markup else escape(str(value))).replace('\u2013', '-').replace('\u2014', '-').replace('\u2212', '-')
     style = ParagraphStyle('copy', fontName='SemiBold' if bold else 'Regular', fontSize=size,
                            leading=leading or size * 1.5, textColor=color, spaceAfter=0)
     paragraph = Paragraph(value, style)
     _, height = paragraph.wrap(width, 2000)
+    if measure:
+        return height
     paragraph.drawOn(c, x, top - height)
     return top - height
 
@@ -285,13 +295,26 @@ c.bookmarkPage('services')
 c.addOutlineEntry('Servicios y contacto','services',level=0)
 header('Servicios para tus instrumentos.', 'Calibración, mantenimiento, asistencia técnica y automatización industrial.', number)
 y = H - 198
-for service in institution['services']:
-    image(SOURCE / copy['images'].get('servicio-'+service['id'], images[service['image']]), M, y - 53, 53, 53)
-    text(inline(service,'name'), M + 72, y, W - 2*M - 72, 12, INK, True, markup=True)
-    text(inline(service,'summary'), M + 72, y - 23, W - 2*M - 72, 9.3, MUTED, leading=13, markup=True)
+width = W - 2*M - 72
+for service in services:
+    title = inline(service, 'name')
+    summary = inline(service, 'summary')
+    title_height = text(title, 0, 0, width, 12, INK, True, markup=True, measure=True)
+    summary_height = text(summary, 0, 0, width, 9.3, MUTED, leading=13, markup=True, measure=True)
+    height = max(53, title_height + 5 + summary_height) + 33
+    if height > H - 388:
+        raise ValueError(f"Acortá el nombre o resumen del servicio {service['name']} para el catálogo.")
+    if y - height < 190:
+        c.showPage()
+        number += 1
+        header('Servicios para tus instrumentos.', 'Calibración, mantenimiento, asistencia técnica y automatización industrial.', number)
+        y = H - 198
+    image(service_image(service), M, y - 53, 53, 53)
+    text(title, M + 72, y, width, 12, INK, True, markup=True)
+    text(summary, M + 72, y - title_height - 5, width, 9.3, MUTED, leading=13, markup=True)
+    y -= height
     c.setStrokeColor(LINE)
-    c.line(M, y - 68, W - M, y - 68)
-    y -= 86
+    c.line(M, y + 18, W - M, y + 18)
 c.setFillColor(SURFACE)
 c.roundRect(M, 77, W - 2*M, 109, 8, fill=1, stroke=0)
 text('Conversemos sobre tu aplicación.', M + 20, 168, W - 2*M - 40, 17, INK, True)
@@ -304,12 +327,12 @@ shutil.copyfile(OUTPUT, WEB)
 
 # Fingerprint prevents serving an outdated commercial PDF after content changes.
 digest = hashlib.sha256()
-for filename in ['site.json', 'productos.json', 'institucional.json', 'imagenes.json']:
+for filename in ['site.json', 'productos.json', 'institucional.json', 'imagenes.json', 'textos.json']:
     digest.update((CONTENT / filename).read_bytes())
 for product in products:
     digest.update((SOURCE / images[product['image']]).read_bytes())
-for service in institution['services']:
-    digest.update((SOURCE / copy['images'].get('servicio-'+service['id'], images[service['image']])).read_bytes())
+for service in services:
+    digest.update(service_image(service).read_bytes())
 metadata = {'contentSha256': digest.hexdigest(), 'pdfSha256': hashlib.sha256(OUTPUT.read_bytes()).hexdigest(),
             'indexPages': index_pages, 'productPages': product_pages, 'familyPages': family_pages, 'servicesPage': services_page,
             'pages': number, 'entries': len(products), 'lines': sum(p.get('kind')=='line' for p in products), 'date': '2026-11-18', 'generator': 'scripts/create-instrumental-catalog.py'}

@@ -29,6 +29,9 @@ export function publicationPlan({baseUrl,site,products,pages,images={}}) {
   });
   const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+records.filter(page=>page.slug!=='descargas/'&&!page.slug.startsWith('productos/buscar/')&&!pages.find(p=>p.slug===page.slug)?.redirectTo).map(page=>`<url><loc>${e(page.canonical)}</loc></url>`).join('')+'</urlset>\n';
   const migrations=products.filter(p=>{if(!p.source)return false;const url=new URL(p.source);return url.hostname.replace(/^www\./,'')==='solution.com.ar'&&url.pathname.startsWith('/producto/');}).map(p=>({from:p.source,to:absolute(`productos/${p.slug}/`),status:'Revisar e implementar en el hosting de origen; no aplicada'}));
+  if(pages.some(page=>page.slug==='productos/programador-siemens/'&&page.redirectTo)&&!migrations.some(entry=>entry.from==='https://solution.com.ar/producto/programador-siemens/')){
+    migrations.push({from:'https://solution.com.ar/producto/programador-siemens/',to:absolute('productos/'),status:'Revisar en el hosting de origen'});
+  }
   return {baseUrl:base,status:'Preparación local; dominio propuesto, sin publicación ni indexación activada',pages:records,sitemap,robots:`User-agent: *\nAllow: /\nSitemap: ${absolute('sitemap.xml')}\n`,migrations};
 }
 

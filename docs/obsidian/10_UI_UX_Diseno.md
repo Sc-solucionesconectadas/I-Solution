@@ -1,5 +1,9 @@
 # UI, UX y diseño
 
+## 2026-12-13 · Catálogo y servicios
+
+En el PDF, el alto de cada bloque depende del título y resumen medidos con la tipografía real. Si falta espacio, se continúa en otra página con encabezado y numeración. Los datos de contacto cierran la última página. El control de imágenes comprueba la portada editorial vigente de cada servicio.
+
 ## 2026-11-18 — PDF directo y fotografía TFDP70
 
 Inicio/Instrumentos/footer abren catálogo PDF en otra pestaña con controles nativos; se retira el recorrido duplicado y su feedback de descarga. TFDP70 muestra equipo completo sobre blanco en tarjeta, detalle y documentos; se conserva proporción/contain y origen real. Seis combinaciones de tres rutas/1440–390px sin overflow y enlaces correctos. [[25_Catalogo_PDF_Directo_y_Foto_TFDP70]].
